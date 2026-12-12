@@ -1,0 +1,20 @@
+# Shutterstock. STATUS: unconfirmed; AI filter not known yet
+enabled: false   # DROPPED in Phase 1: no working AI filter (image_type=ai_generated ignored), no per-asset AI field
+url: "https://www.shutterstock.com/search/{slug}"
+slug_style: hyphen
+query: {}
+variant_params:
+  all: {}
+  exclude: null   # unknown until Phase 1
+content_params:
+  any: {}
+  photo: {image_type: photo}
+fixed_params: {}
+page_param: page
+page_size: 100
+ok_marker: "shutterstock"
+count:
+  regex:
+    - '"totalRecords"\s*:\s*([\d]+)'
+    - '([\d,]+)\s+(?:stock photos|images)'
+cards: null

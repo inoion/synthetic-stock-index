@@ -1,0 +1,8 @@
+# Phase 1 replacement candidate (probing). Not enabled until count + AI filter are confirmed.
+name: pixabay
+enabled: false   # NOT ADDED: no AI filter found, see docs/selectors.md
+url: https://pixabay.com/images/search/{slug}/
+ok_marker: pixabay
+count:
+  regex: []
+cards: null

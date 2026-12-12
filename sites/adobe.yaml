@@ -1,0 +1,21 @@
+# Adobe Stock. STATUS: confirmed in Phase 1 (see docs/selectors.md)
+enabled: true
+url: "https://stock.adobe.com/search"
+query: {k: "{q}"}
+# Set the gentech filter explicitly in BOTH variants (Adobe can default to exclude).
+variant_params:
+  all: {"filters[gentech]": "all"}
+  exclude: {"filters[gentech]": "exclude"}
+content_params:
+  any: {}
+  photo: {"filters[content_type:photo]": "1", "filters[content_type:illustration]": "0", "filters[content_type:zip_vector]": "0", "filters[content_type:video]": "0", "filters[content_type:template]": "0", "filters[content_type:3d]": "0", "filters[content_type:image]": "0"}
+fixed_params: {}
+page_param: search_page
+page_size: 100
+ok_marker: "stock\\.adobe"
+count:
+  regex:
+    - '"search_pagination":\{"total_results":(\d+)'
+# Embedded search JSON: one object per card, in page order (checked against data-content-id order).
+cards:
+  json_regex: '"content_id":(?P<id>\d+)(?:(?!"content_id").){0,6000}?"is_gentech":(?P<ai>true|false)'

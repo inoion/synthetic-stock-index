@@ -1,0 +1,1201 @@
+site,keyword,positions,flagged,visible_share,category,portfolio_share,subset
+adobe,3d printing,100,21,0.21,technology,0.32484261933526565,False
+adobe,5g,100,15,0.15,technology,0.3767578332448221,False
+adobe,abc,100,8,0.08,education,0.12348260715223759,False
+adobe,accounting,100,15,0.15,business,0.223045198572987,False
+adobe,advent calendar,100,28,0.28,holidays,0.2662057331838814,False
+adobe,adventure,100,7,0.07,travel,0.5937491797939751,False
+adobe,advertising,100,21,0.21,business,0.45699653592625195,False
+adobe,aging well,100,77,0.77,lifestyle,0.11541329219694048,False
+adobe,airbnb,100,10,0.1,travel,0.2542693063321747,False
+adobe,airplane,100,5,0.05,travel,0.3560865353423693,True
+adobe,airport,100,11,0.11,travel,0.3697887271067602,True
+adobe,allergy,100,16,0.16,health,0.22153204189875103,False
+adobe,alphabet,99,9,0.09090909090909091,education,0.12349879288791872,False
+adobe,alps,98,12,0.12244897959183673,travel,0.20529653532738115,False
+adobe,ambulance,100,20,0.2,health,0.21161850004095692,False
+adobe,american flag,100,12,0.12,holidays,0.47505886172066525,False
+adobe,analytics,100,24,0.24,technology,0.5415249016596363,False
+adobe,angry person,100,5,0.05,people,0.16335244072634375,False
+adobe,animals,100,13,0.13,nature,0.4780471537511808,False
+adobe,anxiety,100,11,0.11,people,0.4131756238576008,False
+adobe,app development,100,22,0.22,technology,0.377752559447765,False
+adobe,appetizer,100,33,0.33,food,0.5454378946131596,False
+adobe,apple,99,4,0.04040404040404041,food,0.4548758696216038,False
+adobe,architect,100,8,0.08,business,0.32373882066244875,False
+adobe,architecture,99,5,0.050505050505050504,travel,0.4699638756248759,False
+adobe,art,100,21,0.21,lifestyle,0.5514125109417469,False
+adobe,art class,100,16,0.16,education,0.3184634653598037,False
+adobe,artificial intelligence,100,43,0.43,technology,0.9092079189320541,True
+adobe,artist,100,4,0.04,people,0.4283427581048896,False
+adobe,astronaut,100,32,0.32,technology,0.6222357219324033,False
+adobe,athlete,100,14,0.14,people,0.32944143013500565,False
+adobe,audiobook,100,40,0.4,education,0.18742642731018247,False
+adobe,augmented reality,100,12,0.12,technology,0.7154845709857881,False
+adobe,aurora,100,14,0.14,nature,0.7466630663202364,False
+adobe,automation,100,31,0.31,technology,0.4990961803248843,False
+adobe,autumn,100,9,0.09,nature,0.4444263267914512,True
+adobe,avatar,100,11,0.11,people,0.2968916739372999,False
+adobe,avocado,100,13,0.13,food,0.5922019582938891,False
+adobe,baby,100,2,0.02,people,0.3403026126412635,True
+adobe,baby shower,100,21,0.21,holidays,0.356490080686251,False
+adobe,bachelorette party,100,6,0.06,holidays,0.14269762495568947,False
+adobe,back pain,100,10,0.1,health,0.32453935388572663,False
+adobe,back to school,100,27,0.27,holidays,0.3699054998697403,False
+adobe,back view,100,25,0.25,people,0.38854779316018434,False
+adobe,backpack,100,12,0.12,education,0.3443308295778579,True
+adobe,backpacker,100,25,0.25,travel,0.21741181825853687,False
+adobe,bakery,100,17,0.17,food,0.5195299334820488,True
+adobe,baking,100,12,0.12,food,0.549720464193964,False
+adobe,baking at home,100,27,0.27,lifestyle,0.42170585693540247,False
+adobe,bali,99,0,0.0,travel,0.16913643744118678,False
+adobe,banana,100,6,0.06,food,0.5141239818491079,False
+adobe,banking,100,35,0.35,business,0.3351583569366708,False
+adobe,bar,100,21,0.21,lifestyle,0.4597790753018957,False
+adobe,barbecue,100,21,0.21,food,0.4823967150522797,False
+adobe,barber,100,4,0.04,lifestyle,0.2140286720751784,False
+adobe,barcelona,100,1,0.01,travel,0.08213374881014386,False
+adobe,basketball,100,11,0.11,health,0.3820969809668268,False
+adobe,bathroom,100,17,0.17,lifestyle,0.47423981842922724,True
+adobe,battery,100,8,0.08,technology,0.35384857290944777,False
+adobe,beach,100,2,0.02,travel,0.3236741939551411,True
+adobe,beach party,100,40,0.4,holidays,0.4573809483998261,False
+adobe,beach sand,100,6,0.06,nature,0.3766963986723457,False
+adobe,bear,99,6,0.06060606060606061,nature,0.4295395211449856,False
+adobe,beard,99,23,0.23232323232323232,people,0.45074831384494823,False
+adobe,beauty,99,12,0.12121212121212122,people,0.5511517827306263,False
+adobe,beauty products,100,56,0.56,lifestyle,0.52722646921999,False
+adobe,bedroom,100,16,0.16,lifestyle,0.5220634984758833,True
+adobe,bee,99,11,0.1111111111111111,nature,0.37038203314105544,False
+adobe,beer,100,12,0.12,food,0.43954082552790524,False
+adobe,berries,100,19,0.19,food,0.5372482561818415,False
+adobe,bicycle tour,100,20,0.2,travel,0.20652269528501055,False
+adobe,big data,100,15,0.15,technology,0.5463080919102331,False
+adobe,biology,100,39,0.39,education,0.5624677274646545,False
+adobe,biometrics,100,58,0.58,technology,0.615304016764513,False
+adobe,bird,99,6,0.06060606060606061,nature,0.3725131819616195,False
+adobe,birthday,100,20,0.2,holidays,0.44821244793905435,False
+adobe,birthday balloons,100,40,0.4,holidays,0.6382497163787845,False
+adobe,birthday cake,100,30,0.3,food,0.5564682737842362,False
+adobe,birthday party,100,24,0.24,people,0.44824940686179016,False
+adobe,bitcoin,100,24,0.24,technology,0.3646827412635192,True
+adobe,black friday,100,50,0.5,holidays,0.4268944467979597,False
+adobe,blackboard,100,17,0.17,education,0.30964112290550144,False
+adobe,blockchain,100,26,0.26,technology,0.5246385470349477,True
+adobe,blood pressure,100,11,0.11,health,0.28434184801769175,False
+adobe,blood test,100,15,0.15,health,0.24246110101887686,False
+adobe,board games,100,14,0.14,lifestyle,0.4204784483944909,False
+adobe,boat,100,2,0.02,travel,0.2498926760994084,False
+adobe,booking,100,12,0.12,travel,0.39876676130748423,False
+adobe,books,100,12,0.12,education,0.3987758991291245,True
+adobe,boss,100,12,0.12,business,0.2127763116287352,False
+adobe,boxing,100,22,0.22,health,0.43717742187900993,False
+adobe,braille,100,21,0.21,education,0.5468064254974647,False
+adobe,brain,100,15,0.15,education,0.5585190690612377,False
+adobe,brainstorming,100,37,0.37,business,0.3864975285754326,True
+adobe,branding,100,13,0.13,business,0.39517271259140735,False
+adobe,bread,100,3,0.03,food,0.47047805759941097,True
+adobe,breakfast,100,4,0.04,food,0.48111280205695023,True
+adobe,breathing,100,15,0.15,health,0.4175361891372116,False
+adobe,bride,100,11,0.11,people,0.299531652279267,False
+adobe,bridge,99,5,0.050505050505050504,travel,0.21502452588454968,False
+adobe,brunch,100,22,0.22,food,0.6315236451244821,False
+adobe,bullying,100,15,0.15,education,0.27609868641387264,False
+adobe,burger,100,6,0.06,food,0.5468969250545418,True
+adobe,burnout,100,21,0.21,business,0.43556316968584957,False
+adobe,business card,100,0,0.0,business,0.16485582172593827,False
+adobe,business chart,100,33,0.33,business,0.3768228778080598,False
+adobe,business lunch,100,37,0.37,business,0.22226615693823465,False
+adobe,business man,100,12,0.12,business,0.25707984458351424,True
+adobe,business meeting,100,5,0.05,business,0.3522607403897483,True
+adobe,business people,100,10,0.1,business,0.27380277143836473,True
+adobe,business strategy,100,33,0.33,business,0.4315811152343756,False
+adobe,business travel,100,9,0.09,business,0.28940768026007274,False
+adobe,business woman,100,18,0.18,business,0.2673747986504862,True
+adobe,butterfly,100,6,0.06,nature,0.5025947211251848,False
+adobe,cafe,100,17,0.17,food,0.46087014197598913,False
+adobe,cake,100,8,0.08,food,0.49173384724390806,True
+adobe,calculator,100,7,0.07,business,0.18485451571035738,False
+adobe,call center,100,13,0.13,business,0.24096362175155248,False
+adobe,camera,100,6,0.06,technology,0.31264525959572126,False
+adobe,camera lifestyle,100,12,0.12,lifestyle,0.26117193295289276,False
+adobe,camper van,100,18,0.18,travel,0.3576541035575907,False
+adobe,camping,100,10,0.1,travel,0.4148222518303695,False
+adobe,camping lifestyle,100,20,0.2,lifestyle,0.3701356760940817,False
+adobe,campus,100,36,0.36,education,0.5421769690184589,True
+adobe,cancer awareness,100,27,0.27,health,0.49121704228276164,False
+adobe,candy cane,99,19,0.1919191919191919,holidays,0.5679254024496082,False
+adobe,canyon,100,3,0.03,travel,0.253328229372925,False
+adobe,car,100,7,0.07,lifestyle,0.31449110812479186,False
+adobe,car travel,100,12,0.12,travel,0.32029279297412117,False
+adobe,career,100,48,0.48,business,0.3768870929331941,False
+adobe,caregiver,100,8,0.08,health,0.3844594276754214,False
+adobe,carnival,100,24,0.24,holidays,0.44001464259857315,False
+adobe,cash,100,4,0.04,business,0.22493354306139476,False
+adobe,castle,100,17,0.17,travel,0.22666287436841007,False
+adobe,cat,100,1,0.01,nature,0.5309276645949281,False
+adobe,cat lover,100,45,0.45,lifestyle,0.7245110946983077,False
+adobe,celebrating,100,40,0.4,people,0.2902360247390207,False
+adobe,celebration,100,28,0.28,holidays,0.5844632550065069,False
+adobe,cereal,100,16,0.16,food,0.2844469195400872,False
+adobe,certificate,100,1,0.01,education,0.19958916415954125,False
+adobe,chalk,100,1,0.01,education,0.2510850095433857,False
+adobe,champagne toast,100,32,0.32,holidays,0.654638582035956,True
+adobe,charcuterie board,100,40,0.4,food,0.8144075805963419,False
+adobe,chatbot,100,46,0.46,technology,0.3653437430895108,False
+adobe,cheese,100,6,0.06,food,0.520958638671607,False
+adobe,chef,100,11,0.11,food,0.5176299130958626,False
+adobe,chemistry,100,22,0.22,education,0.44801685982467365,False
+adobe,cherry blossom,100,19,0.19,nature,0.46776970174069804,False
+adobe,chicken,100,4,0.04,food,0.45360188802372864,True
+adobe,child,100,1,0.01,people,0.36953786421704327,True
+adobe,child health,100,11,0.11,health,0.25351701025611684,False
+adobe,children learning,100,15,0.15,education,0.3847867346528818,False
+adobe,chinese new year,100,26,0.26,holidays,0.5332280597639311,False
+adobe,chips,100,17,0.17,food,0.4779535306337551,False
+adobe,chocolate,100,10,0.1,food,0.5879613624562148,False
+adobe,christmas,100,8,0.08,holidays,0.5132426404361061,True
+adobe,christmas background,100,21,0.21,holidays,0.48241403589393694,True
+adobe,christmas dinner,100,30,0.3,holidays,0.5235380483516194,True
+adobe,christmas gifts,100,21,0.21,holidays,0.5211803379618941,True
+adobe,christmas lights,100,14,0.14,holidays,0.6261448351651236,True
+adobe,christmas market,100,27,0.27,holidays,0.5073922485435809,False
+adobe,christmas morning,100,45,0.45,holidays,0.48074352417631383,False
+adobe,christmas tree,100,29,0.29,holidays,0.5511204388024643,True
+adobe,church,100,19,0.19,holidays,0.20615611598478684,False
+adobe,cinema,100,16,0.16,lifestyle,0.34550550324274754,False
+adobe,circuit board,100,24,0.24,technology,0.7069954005999946,False
+adobe,city life,100,34,0.34,lifestyle,0.48448765039235187,False
+adobe,city skyline,100,4,0.04,travel,0.47052081606739077,False
+adobe,class photo,100,19,0.19,education,0.5503145202802328,False
+adobe,classroom,100,17,0.17,education,0.4971878670668706,True
+adobe,cleaning,100,6,0.06,lifestyle,0.6284300425291544,False
+adobe,climate change,100,16,0.16,nature,0.6434708743774996,False
+adobe,climbing,100,2,0.02,lifestyle,0.35942646415643453,False
+adobe,clothes,100,7,0.07,lifestyle,0.43417892906664923,False
+adobe,cloud computing,99,42,0.42424242424242425,technology,0.5150701600244099,True
+adobe,clouds,100,4,0.04,nature,0.43750391218736634,True
+adobe,cocktail,100,7,0.07,food,0.5584050000277733,False
+adobe,coding,100,17,0.17,technology,0.4732940649874745,True
+adobe,coding for kids,100,27,0.27,education,0.39932415307932756,False
+adobe,coffee,100,2,0.02,food,0.4904148022783006,False
+adobe,coffee break,100,21,0.21,business,0.428019062209033,False
+adobe,coffee shop,100,20,0.2,food,0.4549532816878989,False
+adobe,college,100,21,0.21,education,0.2792946959302906,True
+adobe,compass,100,12,0.12,travel,0.34400532023264485,False
+adobe,computer,100,3,0.03,technology,0.32019333107856135,True
+adobe,concert,100,18,0.18,lifestyle,0.43738971330342435,False
+adobe,conference room,100,25,0.25,business,0.5348705413392956,True
+adobe,confetti,100,1,0.01,holidays,0.5775851640505383,False
+adobe,confident woman,100,12,0.12,people,0.36093047132225886,False
+adobe,construction worker,100,6,0.06,business,0.43416776449876826,False
+adobe,contactless payment,100,52,0.52,technology,0.370304242251107,False
+adobe,content creator,100,19,0.19,technology,0.46156217273607464,False
+adobe,contract signing,100,10,0.1,business,0.17916471473068565,False
+adobe,cookies,100,13,0.13,food,0.4608234620580579,False
+adobe,cooking,100,8,0.08,food,0.48196931242528385,False
+adobe,cooking at home,100,12,0.12,lifestyle,0.4777871960718059,False
+adobe,coral reef,100,11,0.11,nature,0.5514307894540822,False
+adobe,corporate office,100,22,0.22,business,0.39599261198954067,True
+adobe,cosmetics,100,17,0.17,lifestyle,0.5175641595155299,False
+adobe,costume,100,25,0.25,holidays,0.5178649038855699,True
+adobe,countdown,100,2,0.02,holidays,0.3883157419149931,True
+adobe,countryside,100,8,0.08,travel,0.3754835561907356,False
+adobe,couple,98,3,0.030612244897959183,people,0.3090801199029905,False
+adobe,covid,100,6,0.06,health,0.09581345838796429,False
+adobe,cow,99,7,0.0707070707070707,nature,0.44820996936714147,False
+adobe,coworking space,100,42,0.42,business,0.24400061709960355,True
+adobe,cozy home,100,34,0.34,lifestyle,0.7776750452084136,True
+adobe,crafting,100,49,0.49,lifestyle,0.6764564935228146,False
+adobe,crafts,100,34,0.34,education,0.6764512844880521,False
+adobe,credit card,100,2,0.02,business,0.1778779325343575,False
+adobe,croissant,100,15,0.15,food,0.5217800360492779,False
+adobe,crossfit,100,3,0.03,health,0.24566110614249978,False
+adobe,crowd,100,24,0.24,people,0.5841420095281188,False
+adobe,cruise ship,100,16,0.16,travel,0.27056832295615607,False
+adobe,cryptocurrency,100,33,0.33,technology,0.44192814113388257,True
+adobe,cupcake,100,19,0.19,food,0.5419131905875445,False
+adobe,curry,100,15,0.15,food,0.509166928294139,False
+adobe,customer service,100,6,0.06,business,0.32926106026878693,False
+adobe,cyber monday,100,62,0.62,holidays,0.471275638757317,False
+adobe,cyber security,100,21,0.21,technology,0.6312980766097839,True
+adobe,cycling,99,9,0.09090909090909091,health,0.4168684788864138,True
+adobe,daisy,100,10,0.1,nature,0.5518526464004739,False
+adobe,dancer,100,7,0.07,people,0.25539118521834914,False
+adobe,dancing people,100,11,0.11,people,0.3020876526309611,False
+adobe,dashboard,100,12,0.12,technology,0.43436938082267956,False
+adobe,data analysis,100,28,0.28,business,0.5720489055207643,False
+adobe,data center,100,32,0.32,technology,0.6321482432415589,True
+adobe,data protection,100,56,0.56,technology,0.5442148271829075,True
+adobe,date night,100,39,0.39,lifestyle,0.6189035045706727,False
+adobe,day of the dead,100,44,0.44,holidays,0.5967668149126222,False
+adobe,deadline,100,35,0.35,business,0.24031899126548067,False
+adobe,deer,95,7,0.07368421052631578,nature,0.4373224515470192,False
+adobe,delivery,100,11,0.11,business,0.42082445100372745,False
+adobe,dental care,100,20,0.2,health,0.4136767633101161,False
+adobe,dentist,100,4,0.04,health,0.3682103154570124,False
+adobe,depression,100,10,0.1,people,0.33023843836825845,False
+adobe,dermatology,100,29,0.29,health,0.4193840472622198,False
+adobe,desert,100,10,0.1,travel,0.4406075506809147,False
+adobe,desert dunes,100,14,0.14,nature,0.580439841725085,False
+adobe,dessert,100,8,0.08,food,0.5705417120201539,False
+adobe,detox,100,27,0.27,health,0.5533021973272095,False
+adobe,diabetes,100,20,0.2,health,0.27718850191199995,False
+adobe,diet,100,7,0.07,food,0.43714519716581063,False
+adobe,digital marketing,100,17,0.17,business,0.4567077348662823,False
+adobe,digital nomad,100,38,0.38,technology,0.4776909148391918,False
+adobe,digital transformation,100,48,0.48,technology,0.7791126401056704,False
+adobe,digital wallet,100,57,0.57,technology,0.367665001031677,False
+adobe,dining table,100,24,0.24,food,0.6955802110510056,False
+adobe,dinner party,100,27,0.27,holidays,0.5344283457626489,False
+adobe,diploma,100,3,0.03,education,0.3749038528774212,True
+adobe,disabled person,100,18,0.18,people,0.29702364035885936,False
+adobe,diverse group,100,11,0.11,people,0.5302439583631451,False
+adobe,diversity in school,100,31,0.31,education,0.5068356947551579,False
+adobe,diwali,100,55,0.55,holidays,0.6482734838283022,False
+adobe,diy,100,10,0.1,lifestyle,0.5393695823136152,True
+adobe,dj,100,18,0.18,lifestyle,0.4153623468684861,False
+adobe,doctor,100,2,0.02,health,0.2948680815751918,True
+adobe,doctor portrait,100,10,0.1,people,0.2799096383462125,False
+adobe,dog,100,1,0.01,nature,0.47676950693132036,False
+adobe,dog walking,100,11,0.11,lifestyle,0.26807752685171876,False
+adobe,dolphin,100,14,0.14,nature,0.559844905173979,False
+adobe,donut,100,12,0.12,food,0.5067510577935159,False
+adobe,dormitory,100,43,0.43,education,0.3156422739728607,False
+adobe,drawing,100,4,0.04,education,0.6082261867936631,False
+adobe,drone,100,4,0.04,technology,0.1466040683362463,False
+adobe,dubai,100,1,0.01,travel,0.296929775023495,False
+adobe,dumbbells,100,16,0.16,health,0.2596520080735002,False
+adobe,dumplings,100,22,0.22,food,0.46501556484872125,False
+adobe,e book,100,20,0.2,education,0.18554192798076444,False
+adobe,e learning,99,34,0.3434343434343434,technology,0.28824492993969314,False
+adobe,eagle,98,20,0.20408163265306123,nature,0.44019276256161993,False
+adobe,earth,100,5,0.05,nature,0.5866980580926242,False
+adobe,easter,100,10,0.1,holidays,0.5316404492615853,False
+adobe,easter bunny,100,43,0.43,holidays,0.5868431121929775,False
+adobe,easter eggs,100,25,0.25,holidays,0.5816885014381711,False
+adobe,eco friendly,100,72,0.72,lifestyle,0.7688240823806098,False
+adobe,ecology,100,14,0.14,nature,0.44881274228487333,False
+adobe,ecommerce,100,14,0.14,business,0.41076065083433944,False
+adobe,education,100,20,0.2,education,0.4107279001670041,True
+adobe,educational toys,100,49,0.49,education,0.4018754537454175,False
+adobe,eggs,100,6,0.06,food,0.49782303119187243,False
+adobe,eid,100,39,0.39,holidays,0.5401778558807342,False
+adobe,eiffel tower,100,10,0.1,travel,0.29555577144394457,False
+adobe,elderly care,100,17,0.17,health,0.39787070908973005,False
+adobe,elderly man,100,8,0.08,people,0.4014246798620596,True
+adobe,elderly woman,100,10,0.1,people,0.37010817555671843,True
+adobe,electric car,100,12,0.12,technology,0.4058800298417038,False
+adobe,electric vehicle charging,100,28,0.28,technology,0.45206477153912833,False
+adobe,electronics,100,45,0.45,technology,0.47134397243457693,False
+adobe,elephant,100,9,0.09,nature,0.4531430644764854,False
+adobe,elf,100,41,0.41,holidays,0.5005209238607812,False
+adobe,email,100,12,0.12,technology,0.1887299470220127,False
+adobe,emergency room,100,32,0.32,health,0.4704827354182437,False
+adobe,employee,100,17,0.17,business,0.28305030550337434,False
+adobe,engineer,100,7,0.07,business,0.480545222882908,False
+adobe,engineering,100,19,0.19,technology,0.48393684326014136,False
+adobe,english lesson,100,9,0.09,education,0.054807978180220006,False
+adobe,entrepreneur,100,12,0.12,business,0.33559599919079874,True
+adobe,environment,100,14,0.14,nature,0.5234652309702079,False
+adobe,esports,100,49,0.49,technology,0.3846411527063453,False
+adobe,espresso,100,23,0.23,food,0.5061290245100933,False
+adobe,exam,100,6,0.06,education,0.37006031810577605,True
+adobe,exam stress,100,26,0.26,education,0.28735338636236224,False
+adobe,eye exam,100,12,0.12,health,0.42749949646501373,False
+adobe,eyes,100,7,0.07,people,0.5495727969440303,False
+adobe,face closeup,100,14,0.14,people,0.5352654560997185,False
+adobe,facial recognition,100,26,0.26,technology,0.5448867402237904,False
+adobe,factory,100,13,0.13,business,0.4572438344068982,False
+adobe,fall leaves,100,13,0.13,nature,0.5147891272100541,True
+adobe,family,100,3,0.03,people,0.41839262897064383,True
+adobe,family christmas,100,15,0.15,holidays,0.6246261651746825,False
+adobe,family dinner,100,24,0.24,food,0.5799584160825672,True
+adobe,family time,100,5,0.05,lifestyle,0.3904118093056057,False
+adobe,family vacation,100,7,0.07,travel,0.2586390719572776,False
+adobe,farm animals,100,16,0.16,nature,0.3695833862061264,False
+adobe,farmer,100,2,0.02,people,0.32358893925721394,False
+adobe,farmers market,100,28,0.28,food,0.5068554444794777,False
+adobe,fashion,100,10,0.1,lifestyle,0.412118053167343,False
+adobe,fashion model,100,29,0.29,people,0.40967068392999134,False
+adobe,fast food,100,16,0.16,food,0.5019312646823557,False
+adobe,father and son,100,9,0.09,people,0.24827961691425388,True
+adobe,fathers day,100,10,0.1,holidays,0.28027917229702837,False
+adobe,fertility,100,55,0.55,health,0.4006825812384898,False
+adobe,festival,100,12,0.12,holidays,0.5865183749733481,False
+adobe,festival crowd,100,34,0.34,lifestyle,0.7298309101161289,False
+adobe,festive table,100,69,0.69,holidays,0.6909760366353583,False
+adobe,field,100,2,0.02,nature,0.3907276851145097,False
+adobe,finance,100,11,0.11,business,0.33799687533286665,False
+adobe,fine dining,100,29,0.29,food,0.8409429809402043,False
+adobe,fingerprint,100,18,0.18,technology,0.486304315264081,False
+adobe,fintech,100,48,0.48,technology,0.5119531810083544,False
+adobe,fireplace,100,17,0.17,holidays,0.6865444495041044,False
+adobe,fireworks,100,13,0.13,holidays,0.560237864680489,True
+adobe,first aid,100,17,0.17,health,0.35517022542473725,False
+adobe,first day of school,100,31,0.31,education,0.396079466043904,False
+adobe,fish,100,7,0.07,food,0.4036436775306676,True
+adobe,fish underwater,100,19,0.19,nature,0.5351498666880817,False
+adobe,fishing,100,6,0.06,lifestyle,0.40363802386523534,False
+adobe,fitness,100,1,0.01,health,0.36096732714557417,True
+adobe,fitness app,100,16,0.16,health,0.2888592121649079,False
+adobe,flight,98,12,0.12244897959183673,travel,0.39967190188202206,True
+adobe,flowers,100,10,0.1,nature,0.5029080679298054,True
+adobe,fog,100,4,0.04,nature,0.5653147968789862,True
+adobe,food delivery,100,8,0.08,food,0.38952420043814223,False
+adobe,food truck,100,15,0.15,food,0.4411483903440617,False
+adobe,football,100,19,0.19,health,0.3560865004838731,False
+adobe,forest,100,5,0.05,nature,0.4569992366632707,True
+adobe,fourth of july,100,15,0.15,holidays,0.43195356478705016,False
+adobe,fox,100,3,0.03,nature,0.5640196727691589,False
+adobe,friends,100,2,0.02,people,0.385929629024741,True
+adobe,friends dinner,100,16,0.16,lifestyle,0.5322769235390157,False
+adobe,friendship school,100,33,0.33,education,0.3874513242182255,False
+adobe,frog,100,5,0.05,nature,0.466573806615137,False
+adobe,fruit,100,5,0.05,food,0.509927265519502,True
+adobe,full moon,99,10,0.10101010101010101,nature,0.438402764814502,False
+adobe,future technology,100,32,0.32,technology,0.6596297639668566,False
+adobe,galaxy,100,14,0.14,nature,0.7275641502169011,False
+adobe,gaming,100,18,0.18,technology,0.3640686396944583,False
+adobe,garden,100,5,0.05,nature,0.48150052231580664,True
+adobe,garden party,100,36,0.36,holidays,0.5315958650276836,False
+adobe,gardening,100,6,0.06,lifestyle,0.4847092042010052,True
+adobe,gen z,100,6,0.06,people,0.24767836463051732,False
+adobe,gender reveal,100,46,0.46,holidays,0.4758926014845488,False
+adobe,geography,100,43,0.43,education,0.3058230187931255,False
+adobe,geometry,100,6,0.06,education,0.41220293261119956,False
+adobe,gift box,100,15,0.15,holidays,0.5398266063567174,False
+adobe,gingerbread,100,21,0.21,holidays,0.498639423124549,False
+adobe,giraffe,100,7,0.07,nature,0.5094366259084692,False
+adobe,glacier,100,6,0.06,nature,0.3535774250786942,False
+adobe,glasses,100,6,0.06,health,0.5383200813629238,False
+adobe,globe,100,10,0.1,travel,0.46437687288973006,False
+adobe,goal,100,18,0.18,business,0.4598573410602938,False
+adobe,golf,100,8,0.08,health,0.40860733171483965,False
+adobe,graduation,100,17,0.17,people,0.3681768251320317,False
+adobe,graduation cap,100,21,0.21,education,0.5103772498168848,True
+adobe,graduation ceremony,100,31,0.31,education,0.4995959956346541,False
+adobe,graduation party,100,43,0.43,holidays,0.45067780714468414,False
+adobe,grandparents,100,6,0.06,people,0.34965120907820973,True
+adobe,greece,100,3,0.03,travel,0.13841560074227238,False
+adobe,green energy,100,26,0.26,nature,0.5954685404133787,False
+adobe,green leaf,100,12,0.12,nature,0.4759553304626202,False
+adobe,greeting card,100,28,0.28,holidays,0.4431238933848904,False
+adobe,grill,100,16,0.16,food,0.5343655842582247,False
+adobe,grocery shopping,100,13,0.13,food,0.4640586907569236,False
+adobe,groom,100,16,0.16,people,0.33279662729335063,False
+adobe,group of friends,100,15,0.15,people,0.362976672435157,False
+adobe,group project,100,33,0.33,education,0.29852356808512004,False
+adobe,growth chart,100,30,0.3,business,0.4686640551485189,False
+adobe,guitar,99,3,0.030303030303030304,education,0.3311469042884986,False
+adobe,gym,100,5,0.05,health,0.29839503464449835,True
+adobe,hacker,100,29,0.29,technology,0.4098080499949659,True
+adobe,hair,99,13,0.13131313131313133,people,0.39732064462498706,False
+adobe,hair loss,100,29,0.29,health,0.2737567825900499,False
+adobe,hairstyle,99,33,0.3333333333333333,lifestyle,0.36274545450949564,False
+adobe,halloween,100,26,0.26,holidays,0.6012712659549985,True
+adobe,handbag,100,21,0.21,lifestyle,0.405822165489965,False
+adobe,hands,99,3,0.030303030303030304,people,0.30813551324211774,False
+adobe,hands holding,100,3,0.03,people,0.329280910886614,False
+adobe,handshake,100,13,0.13,business,0.40323459358987124,True
+adobe,hanukkah,100,22,0.22,holidays,0.6433962968029148,False
+adobe,happy people,100,3,0.03,people,0.2313008454259669,True
+adobe,headache,100,12,0.12,health,0.20081417335229654,False
+adobe,headphones,100,7,0.07,technology,0.3306031970001906,False
+adobe,headshot,100,12,0.12,people,0.3307454395892979,False
+adobe,health insurance,100,6,0.06,health,0.35154332294947666,False
+adobe,healthcare,100,25,0.25,health,0.42777839410953855,True
+adobe,healthy aging,100,58,0.58,health,0.4326700489599045,False
+adobe,healthy breakfast,100,15,0.15,health,0.4763287152932328,False
+adobe,healthy eating,100,7,0.07,health,0.44450838992062075,True
+adobe,healthy food,100,3,0.03,food,0.4907018417290095,True
+adobe,healthy lifestyle,100,9,0.09,health,0.4205570295626634,True
+adobe,heart,100,9,0.09,holidays,0.4861528831083169,False
+adobe,heart health,100,14,0.14,health,0.39456389136568176,False
+adobe,herbs,100,6,0.06,food,0.47232072938486813,False
+adobe,highway,100,11,0.11,travel,0.3546042796309912,False
+adobe,hiking,100,3,0.03,travel,0.2852649823751805,False
+adobe,hiring,100,10,0.1,business,0.25672907786530763,False
+adobe,history,100,12,0.12,education,0.3032411546698654,False
+adobe,hobby,100,12,0.12,lifestyle,0.408280168330794,True
+adobe,holi,100,33,0.33,holidays,0.6806214999249026,False
+adobe,holiday card,100,20,0.2,holidays,0.43705840928932266,False
+adobe,holiday decoration,100,25,0.25,holidays,0.5505290548615237,False
+adobe,holiday dinner,100,47,0.47,food,0.5174075233612625,False
+adobe,holiday shopping,100,47,0.47,holidays,0.40348392630346214,False
+adobe,holiday travel,100,22,0.22,holidays,0.3196924709232641,False
+adobe,home decor,100,29,0.29,lifestyle,0.6694474616923468,True
+adobe,home interior,100,21,0.21,lifestyle,0.6905759889247243,True
+adobe,home office,100,17,0.17,business,0.4948251776163487,False
+adobe,home renovation,100,17,0.17,lifestyle,0.5658694218728294,True
+adobe,home workout,100,10,0.1,health,0.24985829933020637,False
+adobe,homeschooling,100,24,0.24,education,0.16733154772982903,False
+adobe,homework,100,15,0.15,education,0.3829095215099164,True
+adobe,honey,100,10,0.1,food,0.465182446086985,False
+adobe,honeymoon,100,11,0.11,travel,0.23029372441949217,False
+adobe,horse,100,6,0.06,nature,0.3731986664633891,False
+adobe,hospital,100,17,0.17,health,0.31924795966058117,True
+adobe,hospital bed,100,15,0.15,health,0.4432643331609886,False
+adobe,hostel,100,58,0.58,travel,0.21874407769293344,False
+adobe,hot chocolate,100,24,0.24,holidays,0.5674580670995082,False
+adobe,hotel,100,13,0.13,travel,0.44765104481388973,True
+adobe,hotel room,100,24,0.24,travel,0.6366112500513204,True
+adobe,house keys,99,22,0.2222222222222222,business,0.2958622384590634,False
+adobe,housewarming,100,53,0.53,holidays,0.516636545536694,False
+adobe,housework,100,20,0.2,lifestyle,0.22168923032013926,False
+adobe,hug,100,6,0.06,people,0.42836496738259605,False
+adobe,human resources,100,42,0.42,business,0.5030905878042999,False
+adobe,hybrid work,100,33,0.33,business,0.4939888108558505,False
+adobe,hydration,100,43,0.43,health,0.7829364506941792,False
+adobe,hygge,100,30,0.3,lifestyle,0.7476358494129353,False
+adobe,ice cream,100,10,0.1,food,0.545074394533619,False
+adobe,iceland,100,1,0.01,travel,0.18838895142436574,False
+adobe,idea,100,24,0.24,education,0.36846039883540305,False
+adobe,inclusion,100,28,0.28,education,0.7253040119722917,False
+adobe,independence day,100,38,0.38,holidays,0.3512438533571247,False
+adobe,industrial robot,100,37,0.37,technology,0.6417224921415543,False
+adobe,influencer,100,5,0.05,technology,0.3732064330665838,False
+adobe,injection,100,12,0.12,health,0.47204627638122026,False
+adobe,innovation,99,24,0.24242424242424243,technology,0.771466205557401,False
+adobe,insects,100,13,0.13,nature,0.40640505099300833,False
+adobe,insomnia,100,13,0.13,health,0.3553483073826629,False
+adobe,insurance,100,17,0.17,business,0.25261436109419,False
+adobe,internet of things,100,23,0.23,technology,0.39859675724138627,False
+adobe,investment,100,20,0.2,business,0.42910004235467014,False
+adobe,invoice,100,1,0.01,business,0.15484858778376112,False
+adobe,island,100,14,0.14,travel,0.2645348079774923,True
+adobe,it support,100,26,0.26,technology,0.3816744273514057,False
+adobe,italy,100,0,0.0,travel,0.3236551741970825,False
+adobe,jack o lantern,100,34,0.34,holidays,0.7387780621316435,True
+adobe,jam,100,3,0.03,food,0.3787749643252513,False
+adobe,jewelry,100,10,0.1,lifestyle,0.5555223478940511,False
+adobe,job interview,100,3,0.03,business,0.2285888539711331,True
+adobe,jogging,100,8,0.08,health,0.2634875028527986,True
+adobe,juice,100,9,0.09,food,0.4732501658289108,False
+adobe,jumping,99,9,0.09090909090909091,people,0.31678401931916494,False
+adobe,jungle,100,25,0.25,travel,0.5103913991510332,False
+adobe,keto,100,14,0.14,food,0.4294574574975548,False
+adobe,kids christmas,100,20,0.2,holidays,0.3910123354994702,False
+adobe,kids playing,100,9,0.09,people,0.2888327538284843,True
+adobe,kindergarten,100,23,0.23,education,0.22526373117458223,False
+adobe,kiss,100,19,0.19,people,0.3091060202787624,False
+adobe,kitchen,100,13,0.13,food,0.5426552834123081,False
+adobe,kitchen interior,100,24,0.24,lifestyle,0.6611833411333112,True
+adobe,kitten,100,3,0.03,nature,0.507441101577111,False
+adobe,knitting,100,21,0.21,lifestyle,0.5415143520504083,False
+adobe,knowledge,100,41,0.41,education,0.4577959953256964,False
+adobe,labor day,100,20,0.2,holidays,0.5392854911656629,False
+adobe,laboratory,100,20,0.2,health,0.5307541231784201,False
+adobe,lake,100,5,0.05,travel,0.3054248901738397,False
+adobe,lake reflection,100,15,0.15,nature,0.46025604148487625,False
+adobe,landmark,100,9,0.09,travel,0.15516824431502246,False
+adobe,landscape,100,3,0.03,travel,0.4816009685048896,False
+adobe,languages,100,18,0.18,education,0.2147978794157032,False
+adobe,lanterns,100,26,0.26,holidays,0.6621674468356973,False
+adobe,laptop,100,0,0.0,technology,0.27959421927752875,True
+adobe,laptop work,100,2,0.02,business,0.2642453803534912,False
+adobe,latte art,100,13,0.13,food,0.6845964146243966,False
+adobe,laughing,100,15,0.15,people,0.33340867674147745,False
+adobe,laundry,100,11,0.11,lifestyle,0.39311979460688407,False
+adobe,lavender,100,5,0.05,nature,0.6284488958407438,False
+adobe,lawyer,100,5,0.05,business,0.22495758239298816,False
+adobe,leadership,100,25,0.25,business,0.5426692399347627,True
+adobe,learning letters,100,49,0.49,education,0.21401619813299583,False
+adobe,leaves,100,5,0.05,nature,0.5017644795279953,False
+adobe,lecture,100,36,0.36,education,0.3895222590923761,False
+adobe,legal documents,100,27,0.27,business,0.3893621742321482,False
+adobe,lego,100,12,0.12,education,0.052241555783009215,False
+adobe,lemon,100,5,0.05,food,0.5429867086354597,False
+adobe,lgbt,100,8,0.08,people,0.36655788829908914,False
+adobe,library,100,18,0.18,education,0.507387522862115,True
+adobe,lifestyle,100,7,0.07,lifestyle,0.43876333727571976,True
+adobe,lifestyle portrait,100,10,0.1,people,0.3261199789792057,False
+adobe,light bulb,100,21,0.21,education,0.4699886044327934,False
+adobe,lightning,99,19,0.1919191919191919,nature,0.556972807263411,True
+adobe,lion,99,24,0.24242424242424243,nature,0.5087266211920177,False
+adobe,living room,100,14,0.14,lifestyle,0.6402863425355733,True
+adobe,logistics,100,22,0.22,business,0.5399751438683705,False
+adobe,london,100,1,0.01,travel,0.20035671193501872,False
+adobe,lonely,100,25,0.25,people,0.3740863393336223,False
+adobe,love,96,10,0.10416666666666667,people,0.44404116071676686,False
+adobe,love letter,99,27,0.2727272727272727,holidays,0.2685339387854674,False
+adobe,luggage,100,7,0.07,travel,0.4020555928012611,True
+adobe,lunar new year,100,26,0.26,holidays,0.5293433549415286,False
+adobe,lunch,100,22,0.22,food,0.475662293856965,True
+adobe,lunchbox,100,50,0.5,education,0.6607487430357386,False
+adobe,luxury lifestyle,100,24,0.24,lifestyle,0.5986120640163854,False
+adobe,machine learning,100,35,0.35,technology,0.5717019630903843,False
+adobe,makeup,99,14,0.1414141414141414,people,0.5173849013516523,False
+adobe,man portrait outdoors,100,7,0.07,people,0.34286861942579727,False
+adobe,man with laptop,100,4,0.04,people,0.19027084919360857,False
+adobe,manicure,100,2,0.02,lifestyle,0.3756788715480941,False
+adobe,manufacturing,100,25,0.25,business,0.4942969700440283,False
+adobe,map reading,100,34,0.34,travel,0.32090274282335834,False
+adobe,marathon,100,28,0.28,health,0.3285552307162152,False
+adobe,mardi gras,100,31,0.31,holidays,0.5481976586948962,False
+adobe,marketing,100,9,0.09,business,0.4289568232055111,False
+adobe,martial arts,100,16,0.16,health,0.4428434764652088,False
+adobe,mask,99,12,0.12121212121212122,health,0.37623028036280076,False
+adobe,massage,100,5,0.05,health,0.3283616911896623,False
+adobe,math,100,7,0.07,education,0.2765323019402247,False
+adobe,mathematics,100,27,0.27,education,0.2587952755811009,False
+adobe,meadow,100,22,0.22,nature,0.3604145631180057,False
+adobe,meal prep,100,56,0.56,food,0.8606667460971662,False
+adobe,medical,100,9,0.09,health,0.38026941062250424,True
+adobe,medicine,100,17,0.17,health,0.34561086701922533,False
+adobe,meditation,100,12,0.12,health,0.5800560828478778,True
+adobe,memorial day,100,16,0.16,holidays,0.3127536316805307,False
+adobe,mental health,100,14,0.14,health,0.5980432363587849,False
+adobe,metaverse,100,2,0.02,technology,0.6752636197979474,False
+adobe,mexico,100,4,0.04,travel,0.25499839524185336,False
+adobe,microchip,100,42,0.42,technology,0.6741931674492192,False
+adobe,microphone,100,7,0.07,business,0.405329380157323,False
+adobe,microscope,100,10,0.1,health,0.6358263109444303,False
+adobe,milk,100,20,0.2,food,0.45755277293623114,False
+adobe,milky way,100,7,0.07,nature,0.6657745094406654,False
+adobe,millennials,100,16,0.16,people,0.13677035625976405,False
+adobe,mindfulness,100,25,0.25,health,0.7536827970037634,False
+adobe,minimalism,100,42,0.42,lifestyle,0.7274549939894576,False
+adobe,minimalist interior,100,49,0.49,lifestyle,0.8818675581598339,True
+adobe,mistletoe,100,43,0.43,holidays,0.5439683392153855,False
+adobe,mobile app,100,7,0.07,technology,0.2216281743358929,False
+adobe,mobile banking,99,26,0.26262626262626265,technology,0.19840653973555109,False
+adobe,model,100,32,0.32,people,0.4055051806174745,False
+adobe,money,100,3,0.03,business,0.4883378810951591,False
+adobe,monkey,100,21,0.21,nature,0.36483028854237487,False
+adobe,moon,100,3,0.03,nature,0.6433168586652663,False
+adobe,morning coffee,100,21,0.21,lifestyle,0.5760818901852436,True
+adobe,morning routine,100,37,0.37,lifestyle,0.5608444509773388,True
+adobe,mortgage,100,15,0.15,business,0.3175400224624264,False
+adobe,moss,100,9,0.09,nature,0.47011998610580924,False
+adobe,mother and child,100,2,0.02,people,0.2133615342505777,True
+adobe,mothers day,100,12,0.12,holidays,0.30680781201692303,False
+adobe,motorcycle,100,12,0.12,lifestyle,0.2988413206900033,False
+adobe,motorcycle trip,100,27,0.27,travel,0.1714368314541775,False
+adobe,mountain landscape,100,7,0.07,nature,0.37078641385968075,False
+adobe,mountains,98,4,0.04081632653061224,travel,0.35798986225082924,False
+adobe,movie night,100,39,0.39,lifestyle,0.609872567939165,False
+adobe,moving house,100,10,0.1,lifestyle,0.24697914452523556,False
+adobe,multiethnic,100,22,0.22,people,0.18870513944100697,False
+adobe,mushrooms,100,11,0.11,nature,0.4446258395599637,False
+adobe,music,100,4,0.04,lifestyle,0.39412955195997706,False
+adobe,music lesson,100,11,0.11,education,0.22213970645241582,False
+adobe,musician,100,16,0.16,people,0.36943999661167304,False
+adobe,nail art,100,24,0.24,lifestyle,0.44348211439633656,False
+adobe,national park,100,0,0.0,travel,0.11153871156958572,False
+adobe,nativity,100,75,0.75,holidays,0.28693354342081506,False
+adobe,nature,100,0,0.0,nature,0.5125937136570008,True
+adobe,negotiation,100,29,0.29,business,0.1876623008576695,False
+adobe,netflix,100,3,0.03,lifestyle,0.04326724494010739,False
+adobe,network,100,21,0.21,technology,0.5136743784247207,False
+adobe,networking event,100,60,0.6,business,0.6176595195248509,False
+adobe,neural network,100,63,0.63,technology,0.7544872243131024,False
+adobe,new home,100,9,0.09,lifestyle,0.3734595432329604,False
+adobe,new year,100,31,0.31,holidays,0.4412353349409218,True
+adobe,new years eve,100,28,0.28,holidays,0.39786760299847956,True
+adobe,new york,100,3,0.03,travel,0.2696859451032551,False
+adobe,newborn,100,3,0.03,people,0.2832907212653196,False
+adobe,night sky,100,6,0.06,nature,0.6549843017044276,False
+adobe,nightlife,100,26,0.26,lifestyle,0.6464226419554,False
+adobe,noodles,100,21,0.21,food,0.4604846304481063,False
+adobe,northern lights,100,12,0.12,travel,0.6942817959352658,False
+adobe,notebook,100,5,0.05,education,0.2799258238523836,True
+adobe,notification,100,23,0.23,technology,0.34896638977517763,False
+adobe,numbers,100,9,0.09,education,0.2649433062757021,False
+adobe,nurse,100,3,0.03,people,0.3360204371431471,False
+adobe,nursing home,100,14,0.14,health,0.2732021534296741,False
+adobe,nutrition,100,17,0.17,health,0.4970727699348274,True
+adobe,nuts,100,9,0.09,food,0.47638674739410797,False
+adobe,ocean,100,5,0.05,travel,0.44224362394607436,True
+adobe,ocean waves,100,14,0.14,nature,0.4763055270745907,False
+adobe,office building,100,25,0.25,business,0.3955517826316166,False
+adobe,office desk,100,17,0.17,business,0.4422413256812859,False
+adobe,office party,100,55,0.55,business,0.3769707055098711,False
+adobe,office team,100,21,0.21,business,0.32549323036120936,True
+adobe,oktoberfest,100,17,0.17,holidays,0.4053070855819441,False
+adobe,old town,100,7,0.07,travel,0.15196181593950045,False
+adobe,olive oil,100,18,0.18,food,0.470922165820643,False
+adobe,onboarding,100,24,0.24,business,0.3026536379748048,False
+adobe,online class,100,10,0.1,education,0.24877445329960235,False
+adobe,online course,99,14,0.1414141414141414,education,0.24751144755549803,False
+adobe,online learning,99,13,0.13131313131313133,technology,0.2587228840587638,False
+adobe,online meeting,100,14,0.14,technology,0.20749830080732948,False
+adobe,online shopping,100,7,0.07,business,0.27688733017748857,False
+adobe,organic food,100,4,0.04,food,0.5870653389381779,False
+adobe,ornaments,100,22,0.22,holidays,0.49410647518620165,False
+adobe,outfit,100,38,0.38,lifestyle,0.5012963359489553,False
+adobe,owl,98,8,0.08163265306122448,nature,0.5617823310797916,False
+adobe,painting,100,9,0.09,education,0.5275674548799243,False
+adobe,painting lifestyle,100,33,0.33,lifestyle,0.4256168898813499,False
+adobe,palm trees,97,8,0.08247422680412371,travel,0.4634758060684693,True
+adobe,pancakes,100,21,0.21,food,0.5040173803179232,False
+adobe,panda,99,15,0.15151515151515152,nature,0.6065731966884056,False
+adobe,parent teacher meeting,100,71,0.71,education,0.4414017173358088,False
+adobe,parenting,100,23,0.23,people,0.2689079059772777,False
+adobe,parenting lifestyle,100,37,0.37,lifestyle,0.22456782682522786,False
+adobe,paris,100,1,0.01,travel,0.18235198891996654,False
+adobe,parrot,100,28,0.28,nature,0.5383712854194936,False
+adobe,party,100,9,0.09,people,0.5315812453930333,False
+adobe,party decorations,100,40,0.4,holidays,0.5499091862138571,False
+adobe,passport,100,5,0.05,travel,0.19083042052261215,True
+adobe,password,100,18,0.18,technology,0.2774127706897312,True
+adobe,pasta,100,7,0.07,food,0.45561010724050044,True
+adobe,patient,100,5,0.05,health,0.3801025550872922,True
+adobe,payment,100,19,0.19,business,0.2111502896607171,False
+adobe,peace sign,100,17,0.17,people,0.23717870229077387,False
+adobe,pediatrician,100,17,0.17,health,0.3708151697023608,False
+adobe,pencil,100,4,0.04,education,0.3548831515570459,True
+adobe,penguin,100,12,0.12,nature,0.5178695482274277,False
+adobe,people from above,100,7,0.07,people,0.3084865655788512,False
+adobe,people talking,100,7,0.07,people,0.15198223943473765,False
+adobe,people walking,100,24,0.24,people,0.2701288885940066,False
+adobe,perfume,100,26,0.26,lifestyle,0.6302211671453363,False
+adobe,personal trainer,100,3,0.03,health,0.2918135828627622,False
+adobe,pets,98,10,0.10204081632653061,nature,0.5183541608892558,False
+adobe,pets at home,100,34,0.34,lifestyle,0.5124042805213294,False
+adobe,pharmacy,100,15,0.15,health,0.3317025698045998,False
+adobe,photographer,100,4,0.04,travel,0.25105919992569636,False
+adobe,photography,100,6,0.06,lifestyle,0.7147210785654308,False
+adobe,photography equipment,100,24,0.24,technology,0.5426843069486249,False
+adobe,physics,99,39,0.3939393939393939,education,0.5635511571925699,False
+adobe,physiotherapy,100,13,0.13,health,0.2564372552433541,False
+adobe,piano,100,5,0.05,education,0.38078192709321856,False
+adobe,picnic,100,6,0.06,food,0.5575773267751303,False
+adobe,picnic in park,100,20,0.2,lifestyle,0.3787595457726983,False
+adobe,pilates,100,4,0.04,health,0.15260762797253621,False
+adobe,pills,97,9,0.09278350515463918,health,0.3181222465751316,False
+adobe,pink ribbon,100,37,0.37,health,0.5550869159322098,False
+adobe,pizza,100,11,0.11,food,0.4655257825560377,True
+adobe,planet,100,14,0.14,nature,0.5992950412760735,False
+adobe,plant based,100,52,0.52,food,0.8234112588627239,False
+adobe,plants indoor,100,38,0.38,lifestyle,0.7332579501750808,True
+adobe,playground,100,8,0.08,education,0.3106842887331005,False
+adobe,podcast,99,11,0.1111111111111111,technology,0.39915131029479173,False
+adobe,podcast learning,100,36,0.36,education,0.3049993623262339,False
+adobe,pointing finger,100,9,0.09,people,0.13201274016440745,False
+adobe,polar bear,100,12,0.12,nature,0.6120738818216734,False
+adobe,pollution,100,22,0.22,nature,0.46894873828133066,False
+adobe,pool party,100,16,0.16,holidays,0.5316095094230985,False
+adobe,popcorn,100,18,0.18,food,0.4763407686784443,False
+adobe,portrait,100,2,0.02,people,0.4132110403145263,True
+adobe,pottery,100,12,0.12,lifestyle,0.6379453834298434,False
+adobe,pregnancy,100,6,0.06,health,0.17921652455748532,False
+adobe,pregnant woman,100,4,0.04,people,0.17539700173067027,False
+adobe,preschool,100,24,0.24,education,0.3261363942350672,False
+adobe,presentation,100,2,0.02,business,0.5618385277808522,True
+adobe,presentation school,100,34,0.34,education,0.35457362875605103,False
+adobe,pride,100,11,0.11,people,0.5155410681086499,False
+adobe,professor,100,10,0.1,education,0.2751263080056348,False
+adobe,profile picture,100,26,0.26,people,0.5816667642183405,False
+adobe,programmer,100,14,0.14,technology,0.328478078850188,True
+adobe,promotion,100,20,0.2,business,0.4472615904090098,False
+adobe,psychologist,100,6,0.06,health,0.5098511647908855,False
+adobe,public speaking,100,52,0.52,business,0.3920133133577053,False
+adobe,pumpkin,100,12,0.12,holidays,0.6308218801942842,True
+adobe,puppy,100,4,0.04,nature,0.4755764835307083,False
+adobe,puzzle,100,2,0.02,education,0.3310060340852311,False
+adobe,qr code,100,18,0.18,technology,0.21810730327566802,False
+adobe,rabbit,100,7,0.07,nature,0.5734468286948721,False
+adobe,rain,100,5,0.05,nature,0.4824488458273924,True
+adobe,rainbow,100,8,0.08,nature,0.56651129735136,True
+adobe,ramadan,100,18,0.18,holidays,0.5082076274071696,False
+adobe,ramen,100,19,0.19,food,0.5411793466373309,False
+adobe,reading,100,5,0.05,education,0.34675017383267903,True
+adobe,reading book,100,4,0.04,lifestyle,0.48513122373001727,True
+adobe,real estate,100,12,0.12,business,0.44450433565209546,False
+adobe,recess,100,49,0.49,education,0.3104326478949437,False
+adobe,recipe,100,16,0.16,food,0.6429254828050185,False
+adobe,recycling,100,20,0.2,nature,0.47448439651783825,False
+adobe,rehabilitation,100,29,0.29,health,0.4205722014107718,False
+adobe,reindeer,100,39,0.39,holidays,0.5413623750165176,False
+adobe,relaxation,100,39,0.39,health,0.6267388076397158,False
+adobe,relaxing at home,100,11,0.11,lifestyle,0.4974388318767623,True
+adobe,remote learning,99,21,0.21212121212121213,education,0.341588765597556,False
+adobe,remote team,100,35,0.35,technology,0.38707496447018025,False
+adobe,remote work,100,16,0.16,business,0.35669092428895954,True
+adobe,renewable energy,100,22,0.22,technology,0.6176859803714897,False
+adobe,research,100,20,0.2,health,0.5557669878586498,False
+adobe,research student,100,21,0.21,education,0.39113498377881356,False
+adobe,resort,100,19,0.19,travel,0.35160037103870234,True
+adobe,restaurant,100,12,0.12,food,0.4827028790472409,False
+adobe,resume,100,0,0.0,business,0.2027292945467485,False
+adobe,retail store,100,33,0.33,business,0.43843122638992865,False
+adobe,retirement,100,18,0.18,lifestyle,0.34987653359565574,False
+adobe,retirement party,100,44,0.44,holidays,0.4376343632761455,False
+adobe,rice,100,11,0.11,food,0.45257114675428967,False
+adobe,river,100,4,0.04,nature,0.27366150991382543,False
+adobe,road,100,5,0.05,travel,0.30728380995094623,False
+adobe,road cycling,100,22,0.22,lifestyle,0.2896883297931877,False
+adobe,road trip,100,12,0.12,travel,0.27979406406972307,False
+adobe,robot,100,22,0.22,technology,0.61480422763494,True
+adobe,robotics,100,29,0.29,education,0.7298252657379831,False
+adobe,rocket,100,24,0.24,technology,0.4622083374283071,False
+adobe,romantic couple,99,20,0.20202020202020202,people,0.38350107998778205,False
+adobe,romantic dinner,100,29,0.29,lifestyle,0.5677820653404312,False
+adobe,rome,100,2,0.02,travel,0.13627838639770803,False
+adobe,rooftop party,100,54,0.54,lifestyle,0.5493349275145718,False
+adobe,roses,100,18,0.18,holidays,0.5548722105526311,False
+adobe,roses garden,100,27,0.27,nature,0.4933127169601866,False
+adobe,running,100,12,0.12,people,0.3463878888210976,False
+adobe,sad person,100,8,0.08,people,0.21872223687429135,False
+adobe,safari,100,10,0.1,travel,0.42182287755609416,False
+adobe,sailing,100,17,0.17,travel,0.33854486592694505,False
+adobe,salad,99,10,0.10101010101010101,food,0.4878883367412342,True
+adobe,sale banner,100,21,0.21,holidays,0.25752265667899144,False
+adobe,sales growth,100,30,0.3,business,0.41214016267471737,False
+adobe,salon,100,19,0.19,lifestyle,0.2593019088468,False
+adobe,sandwich,100,8,0.08,food,0.5193413467395501,True
+adobe,santa claus,100,28,0.28,holidays,0.42467467895578415,True
+adobe,santorini,100,9,0.09,travel,0.20909914824344,False
+adobe,satellite,100,18,0.18,technology,0.46185421756395634,False
+adobe,scenic view,100,26,0.26,travel,0.42811836777517087,False
+adobe,scholarship,100,18,0.18,education,0.2787899155021648,False
+adobe,school,100,9,0.09,education,0.3223071694585528,True
+adobe,school bus,100,18,0.18,education,0.3931837734100986,False
+adobe,school supplies,100,9,0.09,education,0.49659463688179184,True
+adobe,science,100,8,0.08,technology,0.6007869496552521,False
+adobe,science class,100,13,0.13,education,0.3903936919786055,False
+adobe,scientist,100,11,0.11,health,0.4679291406018961,False
+adobe,sea,100,2,0.02,travel,0.32866642760709774,True
+adobe,seafood,100,9,0.09,food,0.47163214729014724,True
+adobe,season greetings,100,48,0.48,holidays,0.47148217135518733,False
+adobe,self care,100,15,0.15,health,0.6781760749497785,False
+adobe,self driving car,100,32,0.32,technology,0.5538091531445223,False
+adobe,self love,100,13,0.13,lifestyle,0.38574608615680456,False
+adobe,selfie,100,0,0.0,travel,0.23696748029403125,False
+adobe,selfie stick,100,15,0.15,technology,0.1431777909037212,False
+adobe,semiconductor,100,29,0.29,technology,0.6561871796363449,False
+adobe,seminar,100,29,0.29,business,0.3338983050847458,False
+adobe,senior couple,100,6,0.06,people,0.3379627304234266,True
+adobe,server room,100,20,0.2,technology,0.6950434325996754,True
+adobe,sewing,100,5,0.05,lifestyle,0.413469706921898,False
+adobe,shadow,100,2,0.02,people,0.7031382770597032,False
+adobe,shamrock,100,16,0.16,holidays,0.5808586716303823,False
+adobe,shoes,100,6,0.06,lifestyle,0.3390016285924368,False
+adobe,shop owner,100,10,0.1,business,0.22516645213035452,False
+adobe,shopping,100,6,0.06,lifestyle,0.3277965878437531,False
+adobe,siblings,100,36,0.36,people,0.2844269489790834,True
+adobe,sightseeing,100,12,0.12,travel,0.1210611719377262,False
+adobe,sign language,100,4,0.04,education,0.21362547973732385,False
+adobe,silhouette,100,6,0.06,people,0.4457137755475789,False
+adobe,skateboarding,100,11,0.11,lifestyle,0.32438397916547423,False
+adobe,ski resort,100,10,0.1,travel,0.2279002307364011,False
+adobe,skiing,100,10,0.1,lifestyle,0.2969050214244492,False
+adobe,skills,100,40,0.4,education,0.5690332028793007,False
+adobe,skin care,100,15,0.15,health,0.48212702788675643,False
+adobe,skincare,100,11,0.11,people,0.5791572626882988,False
+adobe,sky,100,0,0.0,nature,0.41240653127187826,True
+adobe,skyscraper,100,18,0.18,business,0.470644243829815,False
+adobe,sleep,100,7,0.07,health,0.44149595458090357,False
+adobe,slow living,100,50,0.5,lifestyle,0.5501517130791189,False
+adobe,small business,100,7,0.07,business,0.3657824573048832,True
+adobe,smart city,100,40,0.4,technology,0.5414385155291751,False
+adobe,smart home,100,20,0.2,technology,0.6319017915579438,False
+adobe,smartphone,100,10,0.1,technology,0.33462624425177595,True
+adobe,smartwatch,100,26,0.26,technology,0.2941419950765745,False
+adobe,smile,100,8,0.08,people,0.34069816940521785,False
+adobe,smiling man,100,10,0.1,people,0.25693609920361865,True
+adobe,smiling woman,100,7,0.07,people,0.2751402457546532,True
+adobe,smoothie,100,10,0.1,food,0.6824684373208566,False
+adobe,snacks,100,15,0.15,food,0.5623394174616961,False
+adobe,snake,100,10,0.1,nature,0.5238200612097935,False
+adobe,snow,100,4,0.04,nature,0.47392957720079754,True
+adobe,snowboarding,100,6,0.06,travel,0.35630869251143754,False
+adobe,snowflakes,100,9,0.09,holidays,0.5367387284661234,False
+adobe,snowman,99,30,0.30303030303030304,holidays,0.5809834262098091,True
+adobe,soccer,100,12,0.12,health,0.35805799370845,False
+adobe,social media,100,4,0.04,technology,0.3250079475386191,False
+adobe,social media marketing,100,11,0.11,business,0.3424235177161293,False
+adobe,sofa,100,9,0.09,lifestyle,0.5462520735416091,True
+adobe,software developer,100,33,0.33,technology,0.3285576382524318,True
+adobe,solar panels,100,7,0.07,technology,0.5818260898689935,False
+adobe,solo travel,100,10,0.1,travel,0.2882722357905702,False
+adobe,soup,100,8,0.08,food,0.481364860364838,True
+adobe,spa,100,7,0.07,health,0.5028085191042803,False
+adobe,spa day,100,32,0.32,lifestyle,0.5060443854895299,False
+adobe,space,100,9,0.09,technology,0.5495437905068787,False
+adobe,spain,100,2,0.02,travel,0.1022733962184815,False
+adobe,special education,100,62,0.62,education,0.5236891226879349,False
+adobe,spices,100,5,0.05,food,0.5156434997552147,False
+adobe,spider,99,7,0.0707070707070707,nature,0.3186727077534248,False
+adobe,sports,100,9,0.09,health,0.31997629887938533,False
+adobe,spreadsheet,100,26,0.26,business,0.33152852421804585,False
+adobe,spring,100,8,0.08,nature,0.4287706979278359,True
+adobe,squirrel,100,9,0.09,nature,0.41631453667473317,False
+adobe,st patricks day,100,36,0.36,holidays,0.5834773537850124,False
+adobe,stars,100,7,0.07,nature,0.5525855593452623,False
+adobe,startup,100,22,0.22,business,0.3356385383726988,True
+adobe,steak,100,8,0.08,food,0.48126796139726535,True
+adobe,stem,100,6,0.06,education,0.514247242574128,False
+adobe,stock market,100,21,0.21,business,0.42978448361435667,False
+adobe,stocking,100,33,0.33,holidays,0.5373722689982976,False
+adobe,storm,100,10,0.1,nature,0.4945201440759871,True
+adobe,streaming,100,21,0.21,technology,0.4663352468636967,False
+adobe,street,100,7,0.07,travel,0.34232900731872684,False
+adobe,street food,100,23,0.23,food,0.5095490635016001,False
+adobe,street style,100,23,0.23,lifestyle,0.3750938559964786,False
+adobe,stress,100,6,0.06,health,0.36210947421333667,False
+adobe,stress at work,100,11,0.11,business,0.23497526095528706,False
+adobe,stretching,100,5,0.05,health,0.2966950831584622,False
+adobe,strong woman,99,11,0.1111111111111111,people,0.2891299019953068,False
+adobe,student,100,8,0.08,people,0.2951021687115373,False
+adobe,student loan,100,26,0.26,education,0.28004486523933625,False
+adobe,student studying,100,17,0.17,education,0.3034240549994073,True
+adobe,study group,100,30,0.3,education,0.3475584424100102,False
+adobe,success,100,25,0.25,business,0.3863957403068639,True
+adobe,suitcase,100,13,0.13,travel,0.37715894821932366,True
+adobe,summer,100,2,0.02,nature,0.392030936798926,True
+adobe,summer holiday,100,12,0.12,travel,0.3517425375087072,False
+adobe,summer party,100,17,0.17,holidays,0.5950580467606965,False
+adobe,sunflower,100,8,0.08,nature,0.4708693940997924,False
+adobe,sunglasses,100,3,0.03,lifestyle,0.5898004346526526,False
+adobe,sunrise,100,13,0.13,nature,0.485470769975501,True
+adobe,sunset,100,2,0.02,nature,0.5231265227876322,True
+adobe,sunset beach,100,16,0.16,travel,0.3974709963503321,True
+adobe,supermarket,100,17,0.17,food,0.3129747138317829,False
+adobe,supplements,100,29,0.29,health,0.544013186346486,True
+adobe,supply chain,100,48,0.48,business,0.6562966354075587,False
+adobe,surfing,100,4,0.04,lifestyle,0.3376065291967658,False
+adobe,surgery,100,10,0.1,health,0.3184290052250987,True
+adobe,surprised,100,14,0.14,people,0.4507012680418139,False
+adobe,sushi,100,6,0.06,food,0.4561792747130298,True
+adobe,sustainability,100,19,0.19,nature,0.754270467955232,False
+adobe,sustainable living,100,57,0.57,lifestyle,0.8260963200578739,False
+adobe,swimming,100,3,0.03,health,0.5967838853418931,True
+adobe,swimming pool,100,2,0.02,travel,0.45794497346774055,True
+adobe,switzerland,100,2,0.02,travel,0.12050797009677403,False
+adobe,table setting,100,23,0.23,food,0.67133974976305,False
+adobe,tablet,100,1,0.01,technology,0.30644356261248257,True
+adobe,tacos,99,19,0.1919191919191919,food,0.6388335352862468,False
+adobe,takeaway,100,24,0.24,food,0.49390784576967933,False
+adobe,target,100,10,0.1,business,0.2927669489060648,False
+adobe,tattoo,100,12,0.12,people,0.354578587986591,False
+adobe,tax,100,6,0.06,business,0.17477767096509506,False
+adobe,tea,100,6,0.06,food,0.48949413312344775,False
+adobe,tea party,100,38,0.38,holidays,0.5617965210535082,False
+adobe,teacher,100,8,0.08,people,0.29525694637850197,False
+adobe,teacher appreciation,100,54,0.54,education,0.614758315252645,False
+adobe,teacher in classroom,100,13,0.13,education,0.4651807063604507,True
+adobe,team meeting,100,14,0.14,business,0.303252992246337,False
+adobe,teamwork,100,15,0.15,business,0.45600158030009563,True
+adobe,tech startup,100,38,0.38,technology,0.3355518989724397,False
+adobe,technology,100,11,0.11,technology,0.48431606483159373,True
+adobe,teenager,100,5,0.05,people,0.2285259155347073,True
+adobe,teenager studying,100,14,0.14,education,0.24174710718121575,False
+adobe,teenagers,100,17,0.17,people,0.22846183399228742,False
+adobe,teeth,100,12,0.12,health,0.4319777671476767,False
+adobe,telemedicine,100,22,0.22,health,0.4624817605415673,False
+adobe,temple,100,30,0.3,travel,0.285571389476407,False
+adobe,tennis,100,4,0.04,health,0.4117944804892166,False
+adobe,test,100,9,0.09,education,0.35975004183046244,False
+adobe,thailand,100,1,0.01,travel,0.17546277359234277,False
+adobe,thanksgiving,100,40,0.4,holidays,0.5856568394980797,True
+adobe,therapy,100,7,0.07,health,0.4574366419023788,False
+adobe,thesis,100,34,0.34,education,0.2637338371322718,False
+adobe,thinking,100,5,0.05,people,0.36742877684592284,False
+adobe,thumbs up,100,10,0.1,people,0.23232817991066257,False
+adobe,tiger,100,12,0.12,nature,0.49951925648319634,False
+adobe,tiny house,100,53,0.53,lifestyle,0.6892920852701026,False
+adobe,toddler,100,6,0.06,people,0.2901245476601838,True
+adobe,tokyo,100,1,0.01,travel,0.13630871932425315,False
+adobe,tomato,99,5,0.050505050505050504,food,0.5201705395036429,False
+adobe,tour guide,100,24,0.24,travel,0.19180852760876005,False
+adobe,tourist,100,8,0.08,travel,0.1869170115606187,False
+adobe,trade show,100,66,0.66,business,0.44025327164278116,False
+adobe,train station,100,16,0.16,travel,0.32153745025050684,True
+adobe,training,100,18,0.18,business,0.3412261493077705,False
+adobe,travel,100,5,0.05,travel,0.31917810357857107,True
+adobe,travel agency,100,10,0.1,travel,0.23167544064943452,False
+adobe,travel background,100,21,0.21,travel,0.3278642940080813,False
+adobe,travel blogger,100,13,0.13,travel,0.32709971797399856,False
+adobe,travel insurance,100,43,0.43,travel,0.21072251257028213,False
+adobe,travel map,100,12,0.12,travel,0.26017870728647097,False
+adobe,treadmill,100,7,0.07,health,0.3919354132936595,False
+adobe,tree planting,100,23,0.23,nature,0.3891638503367467,False
+adobe,trees,100,5,0.05,nature,0.4297809966996455,True
+adobe,trick or treat,100,46,0.46,holidays,0.7088043162678984,True
+adobe,tropical beach,100,12,0.12,travel,0.4397625851060077,True
+adobe,tropical forest,99,22,0.2222222222222222,nature,0.437271484025751,False
+adobe,tulips,100,14,0.14,nature,0.47292078536620236,False
+adobe,turkey dinner,100,46,0.46,holidays,0.46379643759974837,True
+adobe,turtle,100,16,0.16,nature,0.4993278165240088,False
+adobe,tutor,100,14,0.14,education,0.2349864814716641,False
+adobe,ugly sweater,100,34,0.34,holidays,0.41790104539108525,False
+adobe,ultrasound,100,7,0.07,health,0.2675975387112043,False
+adobe,uniform,100,20,0.2,education,0.3791769055673459,False
+adobe,university,100,18,0.18,education,0.27976897668729983,True
+adobe,urban lifestyle,100,35,0.35,lifestyle,0.47898927501726524,False
+adobe,user interface,100,16,0.16,technology,0.3467227056729826,False
+adobe,vacation,100,8,0.08,travel,0.32540660861543896,True
+adobe,vaccine,100,2,0.02,health,0.2755430106617135,False
+adobe,valentines day,100,20,0.2,holidays,0.4760818513820295,False
+adobe,van life,100,28,0.28,lifestyle,0.40939086816191433,False
+adobe,vegan food,100,2,0.02,food,0.5140166140255633,False
+adobe,vegetables,100,6,0.06,food,0.46508028046082306,True
+adobe,vegetarian,100,16,0.16,food,0.43724358939968294,False
+adobe,venice,100,1,0.01,travel,0.2456041457830909,False
+adobe,video call,100,6,0.06,business,0.15269716406262113,True
+adobe,video conference,100,22,0.22,technology,0.17975775620528334,False
+adobe,video games,100,13,0.13,technology,0.3171815170599871,False
+adobe,video gaming,100,23,0.23,lifestyle,0.2547423008882818,False
+adobe,village,100,30,0.3,travel,0.23123552409736947,False
+adobe,vineyard,100,12,0.12,travel,0.40724611464071125,False
+adobe,vinyl records,100,14,0.14,lifestyle,0.6895665444457985,False
+adobe,virtual reality,100,11,0.11,technology,0.6977170689458312,False
+adobe,virus,100,17,0.17,health,0.24823567435560023,False
+adobe,vitamins,100,29,0.29,health,0.4508968602028684,True
+adobe,voice assistant,100,48,0.48,technology,0.42189622594312937,False
+adobe,volcano,100,14,0.14,nature,0.3077771573764039,False
+adobe,vr headset,100,16,0.16,technology,0.615820593286233,False
+adobe,waffles,100,27,0.27,food,0.5239353585795533,False
+adobe,waiter,100,7,0.07,food,0.4609861335081979,False
+adobe,warehouse,100,18,0.18,business,0.5189946005903223,False
+adobe,watch,100,4,0.04,lifestyle,0.3783999506289555,False
+adobe,water drinking,100,9,0.09,health,0.5034471155859591,False
+adobe,waterfall,100,8,0.08,travel,0.45026625413546795,False
+adobe,waterfall nature,100,10,0.1,nature,0.4286449586588369,False
+adobe,waving,100,19,0.19,people,0.4800738713512523,False
+adobe,wearable,100,50,0.5,technology,0.4122320071657888,False
+adobe,web design,100,8,0.08,technology,0.19844961125689722,False
+adobe,website,100,3,0.03,technology,0.25853568185420833,False
+adobe,wedding,100,8,0.08,people,0.426571695787149,False
+adobe,wedding anniversary,100,36,0.36,holidays,0.5251004232779107,False
+adobe,wedding cake,100,18,0.18,food,0.5085729099502124,False
+adobe,wedding planning,100,47,0.47,lifestyle,0.5151423199581132,False
+adobe,weekend,100,34,0.34,lifestyle,0.22562229043874932,True
+adobe,weight loss,100,6,0.06,health,0.2760313409156384,True
+adobe,wellness,100,13,0.13,health,0.43776208631584096,False
+adobe,whale,100,6,0.06,nature,0.49990232273700186,False
+adobe,wheat field,100,13,0.13,nature,0.34655628395450777,False
+adobe,wheelchair,98,4,0.04081632653061224,people,0.3433697465720975,False
+adobe,whiteboard,100,24,0.24,education,0.43233655896920664,False
+adobe,wifi,99,25,0.25252525252525254,technology,0.2617775781137143,False
+adobe,wildlife,100,11,0.11,nature,0.5174352555188024,False
+adobe,wind turbine,100,5,0.05,technology,0.5026353518856431,False
+adobe,wine,100,9,0.09,food,0.45000457457468535,False
+adobe,winter,100,10,0.1,nature,0.5005462034631388,True
+adobe,winter holiday,100,39,0.39,travel,0.579629929681308,False
+adobe,winter wonderland,100,42,0.42,holidays,0.8733100993024021,False
+adobe,wolf,100,21,0.21,nature,0.5487015622449755,False
+adobe,woman with phone,100,4,0.04,people,0.12575079987458365,False
+adobe,women empowerment,99,35,0.35353535353535354,people,0.7386068830924538,False
+adobe,work life balance,100,29,0.29,business,0.49976149806922293,False
+adobe,worker,100,5,0.05,people,0.3084999281171277,False
+adobe,workout,100,1,0.01,health,0.3164465125335417,True
+adobe,workplace diversity,100,36,0.36,business,0.5490008422019753,False
+adobe,workshop,100,16,0.16,business,0.4697348131131297,False
+adobe,world map,100,4,0.04,travel,0.3965658634408027,False
+adobe,wrapping paper,100,32,0.32,holidays,0.3221211908892949,False
+adobe,wreath,100,13,0.13,holidays,0.5194682203359157,False
+adobe,writing,100,5,0.05,education,0.2903069542564163,True
+adobe,yacht,100,13,0.13,travel,0.2660675245776749,False
+adobe,yearbook,100,32,0.32,education,0.16757238351746684,False
+adobe,yoga,100,3,0.03,health,0.33888962742560436,True
+adobe,yogurt,100,6,0.06,food,0.5570691692156876,False
+adobe,young man,100,8,0.08,people,0.16999047017663113,True
+adobe,young woman,96,9,0.09375,people,0.2289368263213174,True
+adobe,youtuber,100,2,0.02,technology,0.14431914729280915,False
+adobe,zebra,100,15,0.15,nature,0.384436907461613,False
+adobe,zero waste,100,29,0.29,lifestyle,0.5711796058349312,False
+adobe,zoom call,100,10,0.1,technology,0.13979356113714964,False
+adobe,zoom class,100,7,0.07,education,0.1333475912955141,False
+freepik,airplane,99,6,0.06060606060606061,travel,0.39383847663590427,True
+freepik,airport,100,14,0.14,travel,0.42667969057484095,True
+freepik,artificial intelligence,100,10,0.1,technology,0.6977794949520427,True
+freepik,autumn,100,5,0.05,nature,0.4581421375965841,True
+freepik,baby,100,7,0.07,people,0.3781894202992053,True
+freepik,backpack,99,3,0.030303030303030304,education,0.47200171249658274,True
+freepik,bakery,98,20,0.20408163265306123,food,0.3595811368004658,True
+freepik,bathroom,99,18,0.18181818181818182,lifestyle,0.42280324265586605,True
+freepik,beach,94,5,0.05319148936170213,travel,0.39871077007057554,True
+freepik,bedroom,98,19,0.19387755102040816,lifestyle,0.4268667438668725,True
+freepik,bitcoin,100,4,0.04,technology,0.31750939181642807,True
+freepik,blockchain,83,33,0.39759036144578314,technology,0.4401898059751478,True
+freepik,books,100,10,0.1,education,0.5120109857645722,True
+freepik,brainstorming,100,13,0.13,business,0.4391155103049196,True
+freepik,bread,100,15,0.15,food,0.36392071772236667,True
+freepik,breakfast,100,7,0.07,food,0.34372881182905013,True
+freepik,burger,100,22,0.22,food,0.5084981237908514,True
+freepik,business man,100,4,0.04,business,0.33025026766399806,True
+freepik,business meeting,100,2,0.02,business,0.4202459081382459,True
+freepik,business people,99,2,0.020202020202020204,business,0.33108788861176236,True
+freepik,business woman,99,12,0.12121212121212122,business,0.3449919569057034,True
+freepik,cake,100,26,0.26,food,0.4107498672056175,True
+freepik,campus,100,22,0.22,education,0.4152423595368219,True
+freepik,champagne toast,100,11,0.11,holidays,0.5193999604586793,True
+freepik,chicken,91,7,0.07692307692307693,food,0.5205447005406086,True
+freepik,child,99,7,0.0707070707070707,people,0.3526681663962236,True
+freepik,christmas,100,9,0.09,holidays,0.43719294571762535,True
+freepik,christmas background,88,12,0.13636363636363635,holidays,0.436072664166237,True
+freepik,christmas dinner,100,8,0.08,holidays,0.5256712938750504,True
+freepik,christmas gifts,100,5,0.05,holidays,0.5013930026673649,True
+freepik,christmas lights,90,2,0.022222222222222223,holidays,0.5976923971641181,True
+freepik,christmas tree,100,11,0.11,holidays,0.46201902350931645,True
+freepik,classroom,100,16,0.16,education,0.6005424815483835,True
+freepik,cloud computing,99,4,0.04040404040404041,technology,0.4716423067038,True
+freepik,clouds,100,3,0.03,nature,0.5156637034598905,True
+freepik,coding,99,16,0.16161616161616163,technology,0.4870179309487554,True
+freepik,college,100,19,0.19,education,0.35708558918704636,True
+freepik,computer,100,7,0.07,technology,0.3882476950515775,True
+freepik,conference room,100,25,0.25,business,0.5839984578835493,True
+freepik,corporate office,100,11,0.11,business,0.4163056314076315,True
+freepik,costume,100,11,0.11,holidays,0.5361761390582365,True
+freepik,countdown,93,1,0.010752688172043012,holidays,0.36081357793547353,True
+freepik,coworking space,100,26,0.26,business,0.4892924038702442,True
+freepik,cozy home,100,29,0.29,lifestyle,0.6786832271796432,True
+freepik,cryptocurrency,100,9,0.09,technology,0.4052212127532633,True
+freepik,cyber security,99,14,0.1414141414141414,technology,0.4409818982869052,True
+freepik,cycling,100,2,0.02,health,0.3525233630530278,True
+freepik,data center,100,8,0.08,technology,0.49052301439349694,True
+freepik,data protection,98,12,0.12244897959183673,technology,0.40946252526502497,True
+freepik,diploma,100,4,0.04,education,0.28600284046078583,True
+freepik,diy,100,5,0.05,lifestyle,0.5114466982009859,True
+freepik,doctor,99,6,0.06060606060606061,health,0.333516485144847,True
+freepik,education,100,2,0.02,education,0.414923626086819,True
+freepik,elderly man,100,3,0.03,people,0.40492185968601313,True
+freepik,elderly woman,100,5,0.05,people,0.37265162885141695,True
+freepik,entrepreneur,99,3,0.030303030303030304,business,0.40790890930139934,True
+freepik,exam,100,2,0.02,education,0.3224355327762467,True
+freepik,fall leaves,100,18,0.18,nature,0.554583634896794,True
+freepik,family,100,2,0.02,people,0.47199906786209267,True
+freepik,family dinner,100,2,0.02,food,0.6287958137206652,True
+freepik,father and son,100,28,0.28,people,0.40511523632950375,True
+freepik,fireworks,100,9,0.09,holidays,0.6065742635504779,True
+freepik,fish,100,7,0.07,food,0.43858484032800227,True
+freepik,fitness,98,3,0.030612244897959183,health,0.3679604917104965,True
+freepik,flight,99,8,0.08080808080808081,travel,0.44165906655570064,True
+freepik,flowers,100,13,0.13,nature,0.5104453810011927,True
+freepik,fog,100,2,0.02,nature,0.529351818315777,True
+freepik,forest,91,8,0.08791208791208792,nature,0.442550611378718,True
+freepik,friends,100,4,0.04,people,0.5032282433429456,True
+freepik,fruit,100,13,0.13,food,0.41115155769344275,True
+freepik,garden,100,27,0.27,nature,0.4392352294360132,True
+freepik,gardening,86,8,0.09302325581395349,lifestyle,0.39100291735642756,True
+freepik,graduation cap,100,3,0.03,education,0.43238228853894867,True
+freepik,grandparents,87,16,0.1839080459770115,people,0.4420826690840132,True
+freepik,gym,100,12,0.12,health,0.33292913858284884,True
+freepik,hacker,100,24,0.24,technology,0.4267557397679675,True
+freepik,halloween,99,7,0.0707070707070707,holidays,0.5622734702869716,True
+freepik,handshake,100,2,0.02,business,0.36311414857844104,True
+freepik,happy people,100,4,0.04,people,0.2661478645293615,True
+freepik,healthcare,97,2,0.020618556701030927,health,0.3847957449277879,True
+freepik,healthy eating,99,16,0.16161616161616163,health,0.36116897158534395,True
+freepik,healthy food,100,6,0.06,food,0.3646049737161748,True
+freepik,healthy lifestyle,97,14,0.14432989690721648,health,0.3761999990981688,True
+freepik,hobby,100,2,0.02,lifestyle,0.3374584973344003,True
+freepik,home decor,100,16,0.16,lifestyle,0.6511613370470986,True
+freepik,home interior,100,25,0.25,lifestyle,0.5485685446803413,True
+freepik,home renovation,100,29,0.29,lifestyle,0.46946517085003164,True
+freepik,homework,100,1,0.01,education,0.32468775099860386,True
+freepik,hospital,100,23,0.23,health,0.33665804915348907,True
+freepik,hotel,99,18,0.18181818181818182,travel,0.4147289058949836,True
+freepik,hotel room,100,16,0.16,travel,0.5133613259453584,True
+freepik,island,100,14,0.14,travel,0.38680542808269286,True
+freepik,jack o lantern,100,17,0.17,holidays,0.5154330520065804,True
+freepik,job interview,99,12,0.12121212121212122,business,0.27721707765407694,True
+freepik,jogging,100,9,0.09,health,0.3640502468121971,True
+freepik,kids playing,99,11,0.1111111111111111,people,0.46524925240708487,True
+freepik,kitchen interior,100,41,0.41,lifestyle,0.5793660516040119,True
+freepik,laptop,100,7,0.07,technology,0.3384285387450409,True
+freepik,leadership,100,3,0.03,business,0.5347435924825398,True
+freepik,library,93,8,0.08602150537634409,education,0.5599916674951828,True
+freepik,lifestyle,99,1,0.010101010101010102,lifestyle,0.40804505691678444,True
+freepik,lightning,100,8,0.08,nature,0.43732550115890234,True
+freepik,living room,100,15,0.15,lifestyle,0.5411855708754902,True
+freepik,luggage,100,6,0.06,travel,0.39932992473562196,True
+freepik,lunch,100,15,0.15,food,0.397687173135616,True
+freepik,medical,100,7,0.07,health,0.3312236262052382,True
+freepik,meditation,100,22,0.22,health,0.5072691782065617,True
+freepik,minimalist interior,100,36,0.36,lifestyle,0.7522003097628054,True
+freepik,morning coffee,100,10,0.1,lifestyle,0.3964330564142195,True
+freepik,morning routine,100,6,0.06,lifestyle,0.42471657300622834,True
+freepik,mother and child,100,39,0.39,people,0.4826980193669707,True
+freepik,nature,99,26,0.26262626262626265,nature,0.4185155771501918,True
+freepik,new year,96,8,0.08333333333333333,holidays,0.37663421176993855,True
+freepik,new years eve,100,30,0.3,holidays,0.5581765864001211,True
+freepik,notebook,98,5,0.05102040816326531,education,0.27980279967108385,True
+freepik,nutrition,98,18,0.1836734693877551,health,0.37532463095077784,True
+freepik,ocean,100,13,0.13,travel,0.45202465365271854,True
+freepik,office team,100,3,0.03,business,0.41646105509798353,True
+freepik,palm trees,100,7,0.07,travel,0.4632066389699712,True
+freepik,passport,100,6,0.06,travel,0.24280962927445562,True
+freepik,password,100,3,0.03,technology,0.24351335993016865,True
+freepik,pasta,99,28,0.2828282828282828,food,0.4503343253989003,True
+freepik,patient,100,7,0.07,health,0.39046355933607363,True
+freepik,pencil,100,0,0.0,education,0.37401550186536486,True
+freepik,pizza,100,17,0.17,food,0.45656800118141094,True
+freepik,plants indoor,99,16,0.16161616161616163,lifestyle,0.7426760745432288,True
+freepik,portrait,100,29,0.29,people,0.43218649163574846,True
+freepik,presentation,100,4,0.04,business,0.45742452245941834,True
+freepik,programmer,100,14,0.14,technology,0.3829370991773013,True
+freepik,pumpkin,100,2,0.02,holidays,0.5518408536978091,True
+freepik,rain,100,12,0.12,nature,0.48953263785305745,True
+freepik,rainbow,100,5,0.05,nature,0.4395160417833301,True
+freepik,reading,100,4,0.04,education,0.4453633316628811,True
+freepik,reading book,100,5,0.05,lifestyle,0.4826534341040653,True
+freepik,relaxing at home,99,5,0.050505050505050504,lifestyle,0.2335019179554839,True
+freepik,remote work,100,11,0.11,business,0.4715675177250468,True
+freepik,resort,100,22,0.22,travel,0.3548908294685466,True
+freepik,robot,100,6,0.06,technology,0.6119646422200593,True
+freepik,salad,100,10,0.1,food,0.44615502439590216,True
+freepik,sandwich,100,26,0.26,food,0.48461512765198067,True
+freepik,santa claus,95,22,0.23157894736842105,holidays,0.46873176609503553,True
+freepik,school,99,8,0.08080808080808081,education,0.40402191565419765,True
+freepik,school supplies,96,5,0.052083333333333336,education,0.552155969475998,True
+freepik,sea,100,6,0.06,travel,0.3573754845220149,True
+freepik,seafood,100,28,0.28,food,0.38029978536521325,True
+freepik,senior couple,98,2,0.02040816326530612,people,0.36836677451708133,True
+freepik,server room,100,16,0.16,technology,0.5633356541013654,True
+freepik,siblings,100,16,0.16,people,0.5020606444875428,True
+freepik,sky,100,2,0.02,nature,0.41614926266429436,True
+freepik,small business,100,8,0.08,business,0.37327254035643936,True
+freepik,smartphone,100,9,0.09,technology,0.26205625619781836,True
+freepik,smiling man,100,7,0.07,people,0.3398742178412611,True
+freepik,smiling woman,99,4,0.04040404040404041,people,0.3322358469776708,True
+freepik,snow,100,2,0.02,nature,0.41784196652420785,True
+freepik,snowman,100,5,0.05,holidays,0.510062280973822,True
+freepik,sofa,100,3,0.03,lifestyle,0.42987719659093304,True
+freepik,software developer,91,20,0.21978021978021978,technology,0.41160174026103913,True
+freepik,soup,100,3,0.03,food,0.5044013263617654,True
+freepik,spring,100,6,0.06,nature,0.3714386110643034,True
+freepik,startup,99,13,0.13131313131313133,business,0.29680681391937597,True
+freepik,steak,99,29,0.29292929292929293,food,0.42125200920978323,True
+freepik,storm,100,21,0.21,nature,0.4802527029803658,True
+freepik,student studying,99,4,0.04040404040404041,education,0.4111274478467472,True
+freepik,success,100,4,0.04,business,0.3707301873789768,True
+freepik,suitcase,96,7,0.07291666666666667,travel,0.3793192072648352,True
+freepik,summer,96,8,0.08333333333333333,nature,0.39727307573229464,True
+freepik,sunrise,100,22,0.22,nature,0.47642818903123685,True
+freepik,sunset,98,10,0.10204081632653061,nature,0.5039519623959027,True
+freepik,sunset beach,100,7,0.07,travel,0.47408780162600134,True
+freepik,supplements,94,10,0.10638297872340426,health,0.497732039717719,True
+freepik,surgery,100,6,0.06,health,0.37375415784242344,True
+freepik,sushi,100,8,0.08,food,0.3569938852874918,True
+freepik,swimming,99,1,0.010101010101010102,health,0.43545809162950294,True
+freepik,swimming pool,100,8,0.08,travel,0.42460905654783965,True
+freepik,tablet,99,2,0.020202020202020204,technology,0.3095918067209097,True
+freepik,teacher in classroom,100,36,0.36,education,0.5049967287141922,True
+freepik,teamwork,100,2,0.02,business,0.5085784237296743,True
+freepik,technology,100,10,0.1,technology,0.42208718071608536,True
+freepik,teenager,100,13,0.13,people,0.2708667874570842,True
+freepik,thanksgiving,100,12,0.12,holidays,0.523665095677401,True
+freepik,toddler,100,8,0.08,people,0.36143877941935804,True
+freepik,train station,100,20,0.2,travel,0.4129917222181525,True
+freepik,travel,100,7,0.07,travel,0.36663276744595996,True
+freepik,trees,100,8,0.08,nature,0.48900438045555317,True
+freepik,trick or treat,100,3,0.03,holidays,0.49827814069403015,True
+freepik,tropical beach,92,9,0.09782608695652174,travel,0.43205868128620895,True
+freepik,turkey dinner,100,14,0.14,holidays,0.45848124125476464,True
+freepik,university,98,11,0.11224489795918367,education,0.35738697869269503,True
+freepik,vacation,98,13,0.1326530612244898,travel,0.34509893052548063,True
+freepik,vegetables,100,15,0.15,food,0.49545088439897844,True
+freepik,video call,100,2,0.02,business,0.22021880171953406,True
+freepik,vitamins,99,21,0.21212121212121213,health,0.4325208426143957,True
+freepik,weekend,100,6,0.06,lifestyle,0.23719115321343706,True
+freepik,weight loss,94,2,0.02127659574468085,health,0.2767481769864322,True
+freepik,winter,100,7,0.07,nature,0.44865913540255514,True
+freepik,workout,100,2,0.02,health,0.29412043532668464,True
+freepik,writing,92,1,0.010869565217391304,education,0.37232951729070246,True
+freepik,yoga,100,9,0.09,health,0.3116430024353968,True
+freepik,young man,100,12,0.12,people,0.2587953026529677,True
+freepik,young woman,100,14,0.14,people,0.258031439549966,True

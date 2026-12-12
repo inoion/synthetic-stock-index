@@ -1,0 +1,5 @@
+site,pairs_checked,filtered_gt_total,filter_no_change (filtered == total),share_exactly_0,share_exactly_1,exclude_pages,cards_on_exclude_pages,flagged_ai_cards_on_exclude_pages
+adobe,2000,0,0,0,0,2000.0,199928.0,0.0
+dreamstime,1993,0,0,0,0,,,
+freepik,400,0,0,0,0,400.0,19973.0,19.0
+vecteezy,200,0,0,0,0,,,

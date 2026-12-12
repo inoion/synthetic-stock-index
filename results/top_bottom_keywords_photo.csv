@@ -1,0 +1,121 @@
+site,scope,end,rank,keyword,category,ai_share,total
+adobe,200 subset,top,1,minimalist interior,lifestyle,0.9141418701394607,5936584.0
+adobe,200 subset,top,2,artificial intelligence,technology,0.895499151121296,9767002.0
+adobe,200 subset,top,3,jack o lantern,holidays,0.7700211532331782,759222.0
+adobe,200 subset,top,4,cozy home,lifestyle,0.7528638530725774,8801080.0
+adobe,200 subset,top,5,presentation,business,0.7468736784057096,11108742.0
+adobe,200 subset,top,6,server room,technology,0.715034585439995,257912.0
+adobe,200 subset,top,7,home decor,lifestyle,0.711073602392978,25447121.0
+adobe,200 subset,top,8,plants indoor,lifestyle,0.7012145247707523,3731336.0
+adobe,200 subset,top,9,trick or treat,holidays,0.6970167966896662,8019735.0
+adobe,200 subset,top,10,data center,technology,0.6684413742903421,555021.0
+adobe,200 subset,bottom,1,video call,business,0.1379991779931563,836976.0
+adobe,200 subset,bottom,2,passport,travel,0.14196893753515077,323606.0
+adobe,200 subset,bottom,3,young man,people,0.14446094862988954,15901017.0
+adobe,200 subset,bottom,4,mother and child,people,0.16900287439828107,3320695.0
+adobe,200 subset,bottom,5,happy people,people,0.17669546092447636,28857374.0
+adobe,200 subset,bottom,6,island,travel,0.17683323640177748,9308974.0
+adobe,200 subset,bottom,7,teenager,people,0.1875107136975113,5355294.0
+adobe,200 subset,bottom,8,weekend,lifestyle,0.20135788595023793,2338488.0
+adobe,200 subset,bottom,9,young woman,people,0.20349877808799993,48963837.0
+adobe,200 subset,bottom,10,coworking space,business,0.20379431239526902,491736.0
+freepik,200 subset,top,1,artificial intelligence,technology,0.8019385489667437,701762.0
+freepik,200 subset,top,2,minimalist interior,lifestyle,0.799364248687229,1010458.0
+freepik,200 subset,top,3,fireworks,holidays,0.7944094581749049,235648.0
+freepik,200 subset,top,4,plants indoor,lifestyle,0.7850234466588512,232016.0
+freepik,200 subset,top,5,trick or treat,holidays,0.7840838858298685,142384.0
+freepik,200 subset,top,6,snowman,holidays,0.7733361211661853,153046.0
+freepik,200 subset,top,7,halloween,holidays,0.7528647338820175,1191821.0
+freepik,200 subset,top,8,lightning,nature,0.7504732390926022,131012.0
+freepik,200 subset,top,9,robot,technology,0.7465062685833752,439573.0
+freepik,200 subset,top,10,cozy home,lifestyle,0.7052605696369332,1472236.0
+freepik,200 subset,bottom,1,relaxing at home,lifestyle,0.23508336057535142,76475.0
+freepik,200 subset,bottom,2,video call,business,0.25089145722659223,151157.0
+freepik,200 subset,bottom,3,young woman,people,0.25833824646254694,8005760.0
+freepik,200 subset,bottom,4,weekend,lifestyle,0.2591883745716676,523542.0
+freepik,200 subset,bottom,5,young man,people,0.2597055258566185,3739004.0
+freepik,200 subset,bottom,6,teenager,people,0.27155377732599717,846035.0
+freepik,200 subset,bottom,7,happy people,people,0.2751513453358229,3918687.0
+freepik,200 subset,bottom,8,weight loss,health,0.28019868021422234,154419.0
+freepik,200 subset,bottom,9,smartphone,technology,0.30506004854009755,1500203.0
+freepik,200 subset,bottom,10,passport,travel,0.3076084982749228,88112.0
+dreamstime,200 subset,top,1,minimalist interior,lifestyle,0.7450648600792948,649475.0
+dreamstime,200 subset,top,2,artificial intelligence,technology,0.6212003567916692,744412.0
+dreamstime,200 subset,top,3,plants indoor,lifestyle,0.47988861053469095,279021.0
+dreamstime,200 subset,top,4,home decor,lifestyle,0.4433968608307126,2661787.0
+dreamstime,200 subset,top,5,cozy home,lifestyle,0.4244791721628575,1895252.0
+dreamstime,200 subset,top,6,server room,technology,0.4103816541104396,60395.0
+dreamstime,200 subset,top,7,jack o lantern,holidays,0.37421085858585856,38016.0
+dreamstime,200 subset,top,8,data center,technology,0.37257040856802853,121008.0
+dreamstime,200 subset,top,9,presentation,business,0.3485555195601319,2234852.0
+dreamstime,200 subset,top,10,lightning,nature,0.3120220826566105,143461.0
+dreamstime,200 subset,bottom,1,smiling woman,people,0.0035841230735478395,5360307.0
+dreamstime,200 subset,bottom,2,teenager,people,0.004618651044264837,1627748.0
+dreamstime,200 subset,bottom,3,smiling man,people,0.005686050655895985,2429806.0
+dreamstime,200 subset,bottom,4,young woman,people,0.005763367004901178,13255793.0
+dreamstime,200 subset,bottom,5,young man,people,0.0077657102932166865,5951162.0
+dreamstime,200 subset,bottom,6,happy people,people,0.00846754107372893,8854991.0
+dreamstime,200 subset,bottom,7,elderly woman,people,0.009214727860442595,611304.0
+dreamstime,200 subset,bottom,8,video call,business,0.011292102554776204,241939.0
+dreamstime,200 subset,bottom,9,mother and child,people,0.011767956979019235,1219498.0
+dreamstime,200 subset,bottom,10,senior couple,people,0.01193735858347873,235563.0
+vecteezy,200 subset,top,1,server room,technology,0.8161350844277674,533.0
+vecteezy,200 subset,top,2,graduation cap,education,0.7685834502103787,713.0
+vecteezy,200 subset,top,3,artificial intelligence,technology,0.7053140096618358,1656.0
+vecteezy,200 subset,top,4,champagne toast,holidays,0.6780748663101605,935.0
+vecteezy,200 subset,top,5,senior couple,people,0.6706392199349945,923.0
+vecteezy,200 subset,top,6,diploma,education,0.6657929226736566,763.0
+vecteezy,200 subset,top,7,minimalist interior,lifestyle,0.6595744680851063,3713.0
+vecteezy,200 subset,top,8,burger,food,0.6543650793650794,2520.0
+vecteezy,200 subset,top,9,jack o lantern,holidays,0.6543046357615894,755.0
+vecteezy,200 subset,top,10,data center,technology,0.6476552598225602,789.0
+vecteezy,200 subset,bottom,1,video call,business,0.296411856474259,641.0
+vecteezy,200 subset,bottom,2,password,technology,0.3352534562211982,868.0
+vecteezy,200 subset,bottom,3,nature,nature,0.3354272368527019,12417.0
+vecteezy,200 subset,bottom,4,gardening,lifestyle,0.34004602991944766,5214.0
+vecteezy,200 subset,bottom,5,clouds,nature,0.34024179620034545,8106.0
+vecteezy,200 subset,bottom,6,trees,nature,0.34117758245912483,10581.0
+vecteezy,200 subset,bottom,7,sky,nature,0.3417227587552434,10251.0
+vecteezy,200 subset,bottom,8,summer,nature,0.34677022908268607,10171.0
+vecteezy,200 subset,bottom,9,garden,nature,0.34679543459174716,9112.0
+vecteezy,200 subset,bottom,10,travel,travel,0.3491467576791809,8790.0
+adobe,"1,000",top,1,minimalist interior,lifestyle,0.9141418701394607,5936584.0
+adobe,"1,000",top,2,artificial intelligence,technology,0.895499151121296,9767002.0
+adobe,"1,000",top,3,minimalism,lifestyle,0.884103195678695,18355381.0
+adobe,"1,000",top,4,meal prep,food,0.8758735690546529,866560.0
+adobe,"1,000",top,5,sustainable living,lifestyle,0.838636055674945,892969.0
+adobe,"1,000",top,6,teacher appreciation,education,0.8337280442076179,30402.0
+adobe,"1,000",top,7,fine dining,food,0.8313870814503679,1279896.0
+adobe,"1,000",top,8,plant based,food,0.8302671088233353,1212240.0
+adobe,"1,000",top,9,winter wonderland,holidays,0.8270227787941642,1078986.0
+adobe,"1,000",top,10,cat lover,lifestyle,0.8177711539350248,86556.0
+adobe,"1,000",bottom,1,netflix,lifestyle,0.023222681293631572,7019.0
+adobe,"1,000",bottom,2,lego,education,0.03667039683222863,23234.0
+adobe,"1,000",bottom,3,barcelona,travel,0.046288404139999705,336715.0
+adobe,"1,000",bottom,4,english lesson,education,0.05409732794372408,38098.0
+adobe,"1,000",bottom,5,spain,travel,0.05705700848847523,3957130.0
+adobe,"1,000",bottom,6,covid,health,0.06441113138370827,2141369.0
+adobe,"1,000",bottom,7,national park,travel,0.06835196712423451,4247749.0
+adobe,"1,000",bottom,8,rome,travel,0.07159330346486792,582331.0
+adobe,"1,000",bottom,9,switzerland,travel,0.07415343020105869,1140662.0
+adobe,"1,000",bottom,10,tokyo,travel,0.07476151718893397,654869.0
+dreamstime,"1,000",top,1,neural network,technology,0.7917252614137926,143642.0
+dreamstime,"1,000",top,2,minimalist interior,lifestyle,0.7450648600792948,649475.0
+dreamstime,"1,000",top,3,meal prep,food,0.6330400692893285,109685.0
+dreamstime,"1,000",top,4,artificial intelligence,technology,0.6212003567916692,744412.0
+dreamstime,"1,000",top,5,sustainable living,lifestyle,0.5724332432165408,111337.0
+dreamstime,"1,000",top,6,crafting,lifestyle,0.527938388908096,167762.0
+dreamstime,"1,000",top,7,robotics,education,0.5203650744001073,179032.0
+dreamstime,"1,000",top,8,galaxy,nature,0.500329962539547,412168.0
+dreamstime,"1,000",top,9,party decorations,holidays,0.48905245840393,305137.0
+dreamstime,"1,000",top,10,supply chain,business,0.48737043974002137,134011.0
+dreamstime,"1,000",bottom,1,confident woman,people,0.003187944636513866,1852918.0
+dreamstime,"1,000",bottom,2,smiling woman,people,0.0035841230735478395,5360307.0
+dreamstime,"1,000",bottom,3,angry person,people,0.003625590597890946,286574.0
+dreamstime,"1,000",bottom,4,teenager studying,education,0.0036848513107450003,154416.0
+dreamstime,"1,000",bottom,5,barcelona,travel,0.004044971519767487,308284.0
+dreamstime,"1,000",bottom,6,millennials,people,0.004600753826137111,74553.0
+dreamstime,"1,000",bottom,7,teenager,people,0.004618651044264837,1627748.0
+dreamstime,"1,000",bottom,8,people talking,people,0.005575774368702343,938345.0
+dreamstime,"1,000",bottom,9,smiling man,people,0.005686050655895985,2429806.0
+dreamstime,"1,000",bottom,10,young woman,people,0.005763367004901178,13255793.0

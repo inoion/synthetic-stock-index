@@ -1,0 +1,21 @@
+# Vecteezy. STATUS: confirmed 2026-12-11 on business meeting / healthy food / christmas (see docs/selectors.md).
+# SCOPE: FREE PHOTOS ONLY. /free-photos/<slug> counts only free photos (data-search-total-pro-results="0").
+# - AI filter: ?is_ai_generated-not_ai_generated=true (the page echoes it as checked, count drops, results change).
+#   The radio form ?is_ai_generated=not_ai_generated is IGNORED.
+# - No structured per-card AI flag -> no top-100 visible share.
+enabled: true
+url: "https://www.vecteezy.com/free-photos/{slug}"
+slug_style: hyphen
+variant_params:
+  all: {}
+  exclude: {"is_ai_generated-not_ai_generated": "true"}
+content_params:
+  photo: {}               # the path itself is free photos only
+fixed_params: {}
+page_param: page
+page_size: 100
+ok_marker: 'data-search-results-count="\d+"'
+count:
+  regex:
+    - 'data-search-results-count="(\d+)"'
+cards: null

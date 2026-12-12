@@ -1,0 +1,9 @@
+.env
+data/raw/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+.venv/
+__pycache__/
+.pytest_cache/
+*.sqlite-shm

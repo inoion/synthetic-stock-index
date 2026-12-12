@@ -1,0 +1,22 @@
+# Freepik. STATUS: confirmed in Phase 1 (see docs/selectors.md)
+# Plain/premium requests get an Akamai Bot Manager challenge (bm-verify); needs render_js.
+# Pages reference www.magnific.com as the site domain (Freepik brand change); URL used is freepik.com.
+enabled: true
+url: "https://www.freepik.com/search"
+query: {format: search, query: "{q}"}
+variant_params:
+  all: {}                 # no AI param = no AI filter (page JSON initialActiveFilters shows no ai filter)
+  exclude: {ai: excluded}
+content_params:
+  any: {}
+  photo: {type: photo}
+fixed_params: {}
+page_param: page
+page_size: 50
+ladder: [plain, premium=level_1, premium=level_2, residential, render_js]
+ok_marker: '"pagination":\{"total"'
+count:
+  regex:
+    - '"pagination":\{"total":(\d+)'
+cards:
+  json_regex: '\{"hasPrompt":\w+,"isAIGenerated":(?P<ai>true|false)(?:(?!\{"hasPrompt").)*?"id":(?P<id>\d+)'

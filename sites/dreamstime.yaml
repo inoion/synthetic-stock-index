@@ -1,0 +1,22 @@
+# Dreamstime. STATUS: confirmed in Phase 1 (see docs/selectors.md), with a METHOD CHANGE:
+# - Exclude-AI is a session option (POST ajax/memoptions.php); s_exc_ai=1 in the URL is ignored
+#   (server echoes s_exc_ai:"0"). So we use the AI-ONLY filter: ai_share = only / all.
+# - s_onlyai=y is echoed by the server (varSHget s_onlyai:"y") and changes the title count.
+# - No structured per-card AI badge (only contributor title text) -> no top-100 visible share.
+enabled: true
+url: "https://www.dreamstime.com/search.php"
+query: {srh_field: "{q}"}
+variant_params:
+  all: {}                 # server default: s_exc_ai "0" (AI included), echoed in varSHget
+  only: {s_onlyai: "y"}
+content_params:
+  any: {}
+  photo: {s_ph: "y", s_il: "n", s_video: "n", s_audio: "n"}
+fixed_params: {}
+page_param: pg
+page_size: 80
+ok_marker: "varSHget"
+count:
+  regex:
+    - '<title>\s*([\d,]+)\s'
+cards: null
