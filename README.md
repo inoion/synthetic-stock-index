@@ -40,6 +40,14 @@ Robert Kneschke's tracking, reported by PetaPixel, put Adobe Stock at **47.85% A
 
 Shutterstock and 123RF were dropped, and Pixabay was not added, because none of them had a usable AI filter. The evidence is in [`docs/selectors.md`](docs/selectors.md).
 
+## How it works
+
+<img src="docs/screenshots/how-it-works.png" width="640" alt="Job list, async Python client, ScrapeOps proxy, stock site, validator, raw page and ledger, then analysis">
+
+An ignored URL parameter doesn't raise an error, so every filter had to change the count on real pages before it was used. This is Vecteezy: the first parameter is ignored, the second works.
+
+<img src="docs/screenshots/vecteezy-filter.png" width="720" alt="Vecteezy search: one URL parameter leaves the AI filter on All, the other switches it to Non-AI">
+
 ## What's in the repo
 
 | Path | Contents |
@@ -48,6 +56,7 @@ Shutterstock and 123RF were dropped, and Pixabay was not added, because none of 
 | `qa/sample.csv` | 40 random rows with their URLs, for checking by hand |
 | `docs/selectors.md` | Which URLs, filters and selectors were tested, and how |
 | `sites/` | One config file per site |
+| `scripts/` | Small helpers: trace one request, print results, probe a URL |
 | `ssi/`, `run.py` | The scraper and the analysis |
 | `tests/` | Unit tests |
 
@@ -59,8 +68,9 @@ You need Python 3.12 and a [ScrapeOps](https://scrapeops.io) API key.
 
 ```bash
 python -m venv .venv
-.venv/Scripts/pip install -r requirements.txt    # on macOS/Linux: .venv/bin/pip
-cp .env.example .env                            # then add your key to .env
+source .venv/Scripts/activate      # macOS/Linux: source .venv/bin/activate   PowerShell: .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+cp .env.example .env               # then add your key to .env
 python -m pytest -q
 ```
 
@@ -77,6 +87,22 @@ python run.py analyse --phase full      # writes results/ and charts
 ```
 
 The full run used about 19,800 ScrapeOps credits. Concurrency is capped at 50 in code.
+
+### See it run
+
+Setup, tests and finding the cheapest fetch option that works:
+
+<img src="docs/screenshots/setup-and-discovery.png" width="720" alt="Terminal: install, 12 tests pass, keywords built, plain requests work for Adobe and Dreamstime">
+
+A tiny run on three keywords, then `python scripts/show_results.py`:
+
+<img src="docs/screenshots/mini-run.png" width="720" alt="Terminal: 24 requests, then a table of results with and without AI and the flagged share">
+
+One request on the wire (`python scripts/trace_one.py`):
+
+<img src="docs/screenshots/one-request-trace.png" width="720" alt="Terminal: DNS, TCP and TLS timings, then the wait, download size and parsed count">
+
+These terminal images are drawn from real captured output.
 
 ## Rules
 
